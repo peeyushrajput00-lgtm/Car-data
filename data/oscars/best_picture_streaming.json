@@ -1,0 +1,3061 @@
+{
+ "checked": "2026-12-17",
+ "country": "US",
+ "source": "TMDB API (watch providers by JustWatch)",
+ "films": [
+  {
+   "n": 1,
+   "year": 1927,
+   "title": "Wings",
+   "tmdb_id": 28966,
+   "matched": "Wings (1927)",
+   "subscription": [],
+   "free": [
+    "Darkroom",
+    "Fawesome",
+    "Filmtap",
+    "Hoopla",
+    "Kanopy",
+    "Public Domain Movies"
+   ],
+   "ads": [
+    "Mometu",
+    "Tubi TV"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/28966-wings/watch?locale=US"
+  },
+  {
+   "n": 2,
+   "year": 1929,
+   "title": "The Broadway Melody",
+   "tmdb_id": 65203,
+   "matched": "The Broadway Melody (1929)",
+   "subscription": [],
+   "free": [
+    "Fawesome",
+    "Filmtap",
+    "Kanopy",
+    "Public Domain Movies"
+   ],
+   "ads": [
+    "The Roku Channel",
+    "Tubi TV"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/65203-the-broadway-melody/watch?locale=US"
+  },
+  {
+   "n": 3,
+   "year": 1930,
+   "title": "All Quiet on the Western Front",
+   "tmdb_id": 143,
+   "matched": "All Quiet on the Western Front (1930)",
+   "subscription": [
+    "JustWatch TV Plus",
+    "fuboTV"
+   ],
+   "free": [
+    "Darkroom",
+    "Fawesome",
+    "Hoopla",
+    "JustWatch TV Free",
+    "Kanopy"
+   ],
+   "ads": [
+    "Amazon MX Player",
+    "Amazon Prime Video Free with Ads",
+    "Mometu",
+    "Plex",
+    "Shout! Factory TV",
+    "The Roku Channel",
+    "Tubi TV"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/143-all-quiet-on-the-western-front/watch?locale=US"
+  },
+  {
+   "n": 4,
+   "year": 1931,
+   "title": "Cimarron",
+   "tmdb_id": 42861,
+   "matched": "Cimarron (1931)",
+   "subscription": [
+    "Artiflix"
+   ],
+   "free": [
+    "Fawesome"
+   ],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/42861-cimarron/watch?locale=US"
+  },
+  {
+   "n": 5,
+   "year": 1932,
+   "title": "Grand Hotel",
+   "tmdb_id": 33680,
+   "matched": "Grand Hotel (1932)",
+   "subscription": [
+    "TCM"
+   ],
+   "free": [],
+   "ads": [
+    "Plex",
+    "Tubi TV",
+    "VIX "
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/33680-grand-hotel/watch?locale=US"
+  },
+  {
+   "n": 6,
+   "year": 1933,
+   "title": "Cavalcade",
+   "tmdb_id": 56164,
+   "matched": "Cavalcade (1933)",
+   "subscription": [],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/56164-cavalcade/watch?locale=US"
+  },
+  {
+   "n": 7,
+   "year": 1934,
+   "title": "It Happened One Night",
+   "tmdb_id": 3078,
+   "matched": "It Happened One Night (1934)",
+   "subscription": [
+    "Howdy Amazon Channel"
+   ],
+   "free": [
+    "Fawesome"
+   ],
+   "ads": [
+    "Tubi TV",
+    "YouTube Free"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/3078-it-happened-one-night/watch?locale=US"
+  },
+  {
+   "n": 8,
+   "year": 1935,
+   "title": "Mutiny on the Bounty",
+   "tmdb_id": 12311,
+   "matched": "Mutiny on the Bounty (1935)",
+   "subscription": [],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/12311-mutiny-on-the-bounty/watch?locale=US"
+  },
+  {
+   "n": 9,
+   "year": 1936,
+   "title": "The Great Ziegfeld",
+   "tmdb_id": 43277,
+   "matched": "The Great Ziegfeld (1936)",
+   "subscription": [],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/43277-the-great-ziegfeld/watch?locale=US"
+  },
+  {
+   "n": 10,
+   "year": 1937,
+   "title": "The Life of Emile Zola",
+   "tmdb_id": 43278,
+   "matched": "The Life of Emile Zola (1937)",
+   "subscription": [],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/43278-the-life-of-emile-zola/watch?locale=US"
+  },
+  {
+   "n": 11,
+   "year": 1938,
+   "title": "You Can't Take It with You",
+   "tmdb_id": 34106,
+   "matched": "You Can't Take It with You (1938)",
+   "subscription": [
+    "YouTube TV"
+   ],
+   "free": [],
+   "ads": [
+    "YouTube Free"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/34106-you-can-t-take-it-with-you/watch?locale=US"
+  },
+  {
+   "n": 12,
+   "year": 1939,
+   "title": "Gone with the Wind",
+   "tmdb_id": 770,
+   "matched": "Gone with the Wind (1939)",
+   "subscription": [
+    "HBO Max",
+    "HBO Max Amazon Channel",
+    "YouTube TV"
+   ],
+   "free": [
+    "FlixHouse"
+   ],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Plex",
+    "Spectrum On Demand"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies"
+   ],
+   "link": "https://www.themoviedb.org/movie/770-gone-with-the-wind/watch?locale=US"
+  },
+  {
+   "n": 13,
+   "year": 1940,
+   "title": "Rebecca",
+   "tmdb_id": 223,
+   "matched": "Rebecca (1940)",
+   "subscription": [
+    "Brew",
+    "JustWatch TV Plus"
+   ],
+   "free": [
+    "JustWatch TV Free",
+    "YOW.tv"
+   ],
+   "ads": [
+    "Filmzie"
+   ],
+   "rent": [],
+   "buy": [],
+   "link": "https://www.themoviedb.org/movie/223-rebecca/watch?locale=US"
+  },
+  {
+   "n": 14,
+   "year": 1941,
+   "title": "How Green Was My Valley",
+   "tmdb_id": 43266,
+   "matched": "How Green Was My Valley (1941)",
+   "subscription": [],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/43266-how-green-was-my-valley/watch?locale=US"
+  },
+  {
+   "n": 15,
+   "year": 1942,
+   "title": "Mrs. Miniver",
+   "tmdb_id": 27367,
+   "matched": "Mrs. Miniver (1942)",
+   "subscription": [
+    "IndieFlix",
+    "IndieFlix Shorts Amazon Channel"
+   ],
+   "free": [
+    "Fawesome"
+   ],
+   "ads": [
+    "Mometu",
+    "Philo",
+    "Plex"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/27367-mrs-miniver/watch?locale=US"
+  },
+  {
+   "n": 16,
+   "year": 1942,
+   "title": "Casablanca",
+   "tmdb_id": 289,
+   "matched": "Casablanca (1943)",
+   "subscription": [
+    "HBO Max",
+    "HBO Max Amazon Channel"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/289-casablanca/watch?locale=US"
+  },
+  {
+   "n": 17,
+   "year": 1944,
+   "title": "Going My Way",
+   "tmdb_id": 17661,
+   "matched": "Going My Way (1944)",
+   "subscription": [
+    "Amazon Prime Video",
+    "Amazon Prime Video with Ads"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/17661-going-my-way/watch?locale=US"
+  },
+  {
+   "n": 18,
+   "year": 1945,
+   "title": "The Lost Weekend",
+   "tmdb_id": 28580,
+   "matched": "The Lost Weekend (1945)",
+   "subscription": [],
+   "free": [],
+   "ads": [
+    "Fandango at Home Free"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/28580-the-lost-weekend/watch?locale=US"
+  },
+  {
+   "n": 19,
+   "year": 1946,
+   "title": "The Best Years of Our Lives",
+   "tmdb_id": 887,
+   "matched": "The Best Years of Our Lives (1946)",
+   "subscription": [
+    "Amazon Prime Video",
+    "Amazon Prime Video with Ads",
+    "YouTube TV"
+   ],
+   "free": [
+    "Fawesome",
+    "Hoopla",
+    "Kanopy"
+   ],
+   "ads": [
+    "Plex",
+    "Pluto TV",
+    "Tubi TV",
+    "YouTube Free"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/887-the-best-years-of-our-lives/watch?locale=US"
+  },
+  {
+   "n": 20,
+   "year": 1947,
+   "title": "Gentleman's Agreement",
+   "tmdb_id": 33667,
+   "matched": "Gentleman's Agreement (1947)",
+   "subscription": [],
+   "free": [],
+   "ads": [
+    "Mometu"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/33667-gentleman-s-agreement/watch?locale=US"
+  },
+  {
+   "n": 21,
+   "year": 1948,
+   "title": "Hamlet",
+   "tmdb_id": 23383,
+   "matched": "Hamlet (1948)",
+   "subscription": [
+    "Criterion Channel",
+    "HBO Max",
+    "HBO Max Amazon Channel",
+    "fuboTV"
+   ],
+   "free": [],
+   "ads": [
+    "Plex",
+    "Pluto TV",
+    "Shout! Factory TV",
+    "The Roku Channel",
+    "Tubi TV",
+    "YouTube Free"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home"
+   ],
+   "link": "https://www.themoviedb.org/movie/23383-hamlet/watch?locale=US"
+  },
+  {
+   "n": 22,
+   "year": 1949,
+   "title": "All the King's Men",
+   "tmdb_id": 25430,
+   "matched": "All the King's Men (1949)",
+   "subscription": [],
+   "free": [],
+   "ads": [
+    "Tubi TV",
+    "YouTube Free"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/25430-all-the-king-s-men/watch?locale=US"
+  },
+  {
+   "n": 23,
+   "year": 1950,
+   "title": "All About Eve",
+   "tmdb_id": 705,
+   "matched": "All About Eve (1950)",
+   "subscription": [
+    "Artiflix",
+    "Broadway HD Amazon Channel",
+    "BroadwayHD",
+    "fuboTV"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/705-all-about-eve/watch?locale=US"
+  },
+  {
+   "n": 24,
+   "year": 1951,
+   "title": "An American in Paris",
+   "tmdb_id": 2769,
+   "matched": "An American in Paris (1951)",
+   "subscription": [],
+   "free": [
+    "Hoopla"
+   ],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/2769-an-american-in-paris/watch?locale=US"
+  },
+  {
+   "n": 25,
+   "year": 1952,
+   "title": "The Greatest Show on Earth",
+   "tmdb_id": 27191,
+   "matched": "The Greatest Show on Earth (1952)",
+   "subscription": [
+    "MGM Plus",
+    "MGM Plus Roku Premium Channel",
+    "MGM+ Amazon Channel",
+    "Philo",
+    "fuboTV"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/27191-the-greatest-show-on-earth/watch?locale=US"
+  },
+  {
+   "n": 26,
+   "year": 1953,
+   "title": "From Here to Eternity",
+   "tmdb_id": 11426,
+   "matched": "From Here to Eternity (1953)",
+   "subscription": [
+    "Amazon Prime Video",
+    "Amazon Prime Video with Ads",
+    "TCM"
+   ],
+   "free": [
+    "Fawesome"
+   ],
+   "ads": [
+    "Philo"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/11426-from-here-to-eternity/watch?locale=US"
+  },
+  {
+   "n": 27,
+   "year": 1954,
+   "title": "On the Waterfront",
+   "tmdb_id": 654,
+   "matched": "On the Waterfront (1954)",
+   "subscription": [
+    "Sony Pictures Core Amazon Channel"
+   ],
+   "free": [],
+   "ads": [
+    "Tubi TV"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/654-on-the-waterfront/watch?locale=US"
+  },
+  {
+   "n": 28,
+   "year": 1955,
+   "title": "Marty",
+   "tmdb_id": 15919,
+   "matched": "Marty (1955)",
+   "subscription": [
+    "Amazon Prime Video",
+    "Amazon Prime Video with Ads"
+   ],
+   "free": [
+    "Fawesome"
+   ],
+   "ads": [
+    "Tubi TV",
+    "YouTube Free"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/15919-marty/watch?locale=US"
+  },
+  {
+   "n": 29,
+   "year": 1956,
+   "title": "Around the World in 80 Days",
+   "tmdb_id": 2897,
+   "matched": "Around the World in 80 Days (1956)",
+   "subscription": [],
+   "free": [
+    "Kanopy"
+   ],
+   "ads": [
+    "Tubi TV"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/2897-around-the-world-in-80-days/watch?locale=US"
+  },
+  {
+   "n": 30,
+   "year": 1957,
+   "title": "The Bridge on the River Kwai",
+   "tmdb_id": 826,
+   "matched": "The Bridge on the River Kwai (1957)",
+   "subscription": [],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/826-the-bridge-on-the-river-kwai/watch?locale=US"
+  },
+  {
+   "n": 31,
+   "year": 1958,
+   "title": "Gigi",
+   "tmdb_id": 17281,
+   "matched": "Gigi (1958)",
+   "subscription": [],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/17281-gigi/watch?locale=US"
+  },
+  {
+   "n": 32,
+   "year": 1959,
+   "title": "Ben-Hur",
+   "tmdb_id": 665,
+   "matched": "Ben-Hur (1959)",
+   "subscription": [
+    "TCM"
+   ],
+   "free": [],
+   "ads": [
+    "Tubi TV"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/665-ben-hur/watch?locale=US"
+  },
+  {
+   "n": 33,
+   "year": 1960,
+   "title": "The Apartment",
+   "tmdb_id": 284,
+   "matched": "The Apartment (1960)",
+   "subscription": [
+    "Amazon Prime Video",
+    "Amazon Prime Video with Ads",
+    "MGM Plus",
+    "MGM Plus Roku Premium Channel",
+    "MGM+ Amazon Channel",
+    "Philo",
+    "YouTube TV",
+    "fuboTV"
+   ],
+   "free": [
+    "Hoopla",
+    "Kanopy"
+   ],
+   "ads": [
+    "Amazon MX Player",
+    "Amazon Prime Video Free with Ads",
+    "Tubi TV",
+    "YouTube Free"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Plex",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/284-the-apartment/watch?locale=US"
+  },
+  {
+   "n": 34,
+   "year": 1961,
+   "title": "West Side Story",
+   "tmdb_id": 1725,
+   "matched": "West Side Story (1961)",
+   "subscription": [
+    "Amazon Prime Video",
+    "Amazon Prime Video with Ads",
+    "YouTube TV"
+   ],
+   "free": [
+    "Hoopla",
+    "Kanopy"
+   ],
+   "ads": [
+    "Amazon MX Player",
+    "Amazon Prime Video Free with Ads",
+    "Tubi TV",
+    "YouTube Free"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Plex",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/1725-west-side-story/watch?locale=US"
+  },
+  {
+   "n": 35,
+   "year": 1962,
+   "title": "Lawrence of Arabia",
+   "tmdb_id": 947,
+   "matched": "Lawrence of Arabia (1962)",
+   "subscription": [
+    "Sony Pictures Core Amazon Channel"
+   ],
+   "free": [],
+   "ads": [
+    "Philo"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "FlixFling",
+    "Google Play Movies",
+    "Plex",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/947-lawrence-of-arabia/watch?locale=US"
+  },
+  {
+   "n": 36,
+   "year": 1963,
+   "title": "Tom Jones",
+   "tmdb_id": 5769,
+   "matched": "Tom Jones (1963)",
+   "subscription": [
+    "Criterion Channel",
+    "HBO Max",
+    "HBO Max Amazon Channel"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home"
+   ],
+   "link": "https://www.themoviedb.org/movie/5769-tom-jones/watch?locale=US"
+  },
+  {
+   "n": 37,
+   "year": 1964,
+   "title": "My Fair Lady",
+   "tmdb_id": 11113,
+   "matched": "My Fair Lady (1964)",
+   "subscription": [
+    "MGM Plus",
+    "MGM Plus Roku Premium Channel",
+    "MGM+ Amazon Channel",
+    "fuboTV"
+   ],
+   "free": [],
+   "ads": [
+    "Philo"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "JustWatch TV Store",
+    "Plex",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/11113-my-fair-lady/watch?locale=US"
+  },
+  {
+   "n": 38,
+   "year": 1965,
+   "title": "The Sound of Music",
+   "tmdb_id": 15121,
+   "matched": "The Sound of Music (1965)",
+   "subscription": [
+    "Disney Plus"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/15121-the-sound-of-music/watch?locale=US"
+  },
+  {
+   "n": 39,
+   "year": 1966,
+   "title": "A Man for All Seasons",
+   "tmdb_id": 874,
+   "matched": "A Man for All Seasons (1966)",
+   "subscription": [],
+   "free": [
+    "Fawesome"
+   ],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/874-a-man-for-all-seasons/watch?locale=US"
+  },
+  {
+   "n": 40,
+   "year": 1967,
+   "title": "In the Heat of the Night",
+   "tmdb_id": 10633,
+   "matched": "In the Heat of the Night (1967)",
+   "subscription": [
+    "Amazon Prime Video",
+    "Amazon Prime Video with Ads",
+    "History Vault",
+    "IndieFlix Shorts Amazon Channel",
+    "MGM Plus",
+    "MGM+ Amazon Channel",
+    "fuboTV"
+   ],
+   "free": [
+    "Fawesome",
+    "Hoopla",
+    "Kanopy"
+   ],
+   "ads": [
+    "Amazon MX Player",
+    "Amazon Prime Video Free with Ads",
+    "Tubi TV"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Plex",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/10633-in-the-heat-of-the-night/watch?locale=US"
+  },
+  {
+   "n": 41,
+   "year": 1968,
+   "title": "Oliver!",
+   "tmdb_id": 17917,
+   "matched": "Oliver! (1968)",
+   "subscription": [
+    "Sony Pictures Core Amazon Channel"
+   ],
+   "free": [
+    "Fawesome"
+   ],
+   "ads": [
+    "The Roku Channel",
+    "Tubi TV",
+    "YouTube Free"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "FlixFling",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/17917-oliver/watch?locale=US"
+  },
+  {
+   "n": 42,
+   "year": 1969,
+   "title": "Midnight Cowboy",
+   "tmdb_id": 3116,
+   "matched": "Midnight Cowboy (1969)",
+   "subscription": [
+    "Amazon Prime Video",
+    "Amazon Prime Video with Ads",
+    "Criterion Channel",
+    "MGM Plus",
+    "MGM Plus Roku Premium Channel",
+    "MGM+ Amazon Channel",
+    "Philo",
+    "fuboTV"
+   ],
+   "free": [
+    "Fawesome",
+    "Hoopla",
+    "Kanopy"
+   ],
+   "ads": [
+    "Amazon MX Player",
+    "Amazon Prime Video Free with Ads",
+    "Tubi TV"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Plex",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/3116-midnight-cowboy/watch?locale=US"
+  },
+  {
+   "n": 43,
+   "year": 1970,
+   "title": "Patton",
+   "tmdb_id": 11202,
+   "matched": "Patton (1970)",
+   "subscription": [
+    "fuboTV"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/11202-patton/watch?locale=US"
+  },
+  {
+   "n": 44,
+   "year": 1971,
+   "title": "The French Connection",
+   "tmdb_id": 1051,
+   "matched": "The French Connection (1971)",
+   "subscription": [
+    "YouTube TV"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/1051-the-french-connection/watch?locale=US"
+  },
+  {
+   "n": 45,
+   "year": 1972,
+   "title": "The Godfather",
+   "tmdb_id": 238,
+   "matched": "The Godfather (1972)",
+   "subscription": [
+    "Paramount Plus Essential",
+    "Paramount Plus Premium",
+    "Paramount+ Amazon Channel",
+    "Paramount+ Roku Premium Channel",
+    "fuboTV"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "FlixFling",
+    "Google Play Movies",
+    "JustWatch TV Store",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/238-the-godfather/watch?locale=US"
+  },
+  {
+   "n": 46,
+   "year": 1973,
+   "title": "The Sting",
+   "tmdb_id": 9277,
+   "matched": "The Sting (1973)",
+   "subscription": [
+    "Amazon Prime Video",
+    "Amazon Prime Video with Ads",
+    "YouTube TV"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/9277-the-sting/watch?locale=US"
+  },
+  {
+   "n": 47,
+   "year": 1974,
+   "title": "The Godfather Part II",
+   "tmdb_id": 240,
+   "matched": "The Godfather Part II (1974)",
+   "subscription": [
+    "Paramount Plus Essential",
+    "Paramount Plus Premium",
+    "Paramount+ Amazon Channel",
+    "Paramount+ Roku Premium Channel",
+    "fuboTV"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "FlixFling",
+    "Google Play Movies",
+    "JustWatch TV Store",
+    "Plex",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/240-the-godfather-part-ii/watch?locale=US"
+  },
+  {
+   "n": 48,
+   "year": 1975,
+   "title": "One Flew Over the Cuckoo's Nest",
+   "tmdb_id": 510,
+   "matched": "One Flew Over the Cuckoo's Nest (1975)",
+   "subscription": [],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/510-one-flew-over-the-cuckoo-s-nest/watch?locale=US"
+  },
+  {
+   "n": 49,
+   "year": 1976,
+   "title": "Rocky",
+   "tmdb_id": 1366,
+   "matched": "Rocky (1976)",
+   "subscription": [
+    "Amazon Prime Video",
+    "Amazon Prime Video with Ads",
+    "HBO Max",
+    "HBO Max Amazon Channel",
+    "MGM Plus",
+    "YouTube TV"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Plex",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/1366-rocky/watch?locale=US"
+  },
+  {
+   "n": 50,
+   "year": 1977,
+   "title": "Annie Hall",
+   "tmdb_id": 703,
+   "matched": "Annie Hall (1977)",
+   "subscription": [
+    "Amazon Prime Video",
+    "Amazon Prime Video with Ads",
+    "MGM Plus",
+    "MGM Plus Roku Premium Channel",
+    "MGM+ Amazon Channel",
+    "fuboTV"
+   ],
+   "free": [
+    "Hoopla",
+    "Kanopy"
+   ],
+   "ads": [
+    "Amazon MX Player",
+    "Amazon Prime Video Free with Ads",
+    "The Roku Channel",
+    "Tubi TV",
+    "YouTube Free"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Plex",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/703-annie-hall/watch?locale=US"
+  },
+  {
+   "n": 51,
+   "year": 1978,
+   "title": "The Deer Hunter",
+   "tmdb_id": 11778,
+   "matched": "The Deer Hunter (1978)",
+   "subscription": [
+    "Netflix",
+    "Netflix Standard with Ads"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "FlixFling",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/11778-the-deer-hunter/watch?locale=US"
+  },
+  {
+   "n": 52,
+   "year": 1979,
+   "title": "Kramer vs. Kramer",
+   "tmdb_id": 12102,
+   "matched": "Kramer vs. Kramer (1979)",
+   "subscription": [
+    "Sony Pictures Core Amazon Channel"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "FlixFling",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/12102-kramer-vs-kramer/watch?locale=US"
+  },
+  {
+   "n": 53,
+   "year": 1980,
+   "title": "Ordinary People",
+   "tmdb_id": 16619,
+   "matched": "Ordinary People (1980)",
+   "subscription": [
+    "MGM Plus"
+   ],
+   "free": [
+    "Hoopla",
+    "Kanopy"
+   ],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/16619-ordinary-people/watch?locale=US"
+  },
+  {
+   "n": 54,
+   "year": 1981,
+   "title": "Chariots of Fire",
+   "tmdb_id": 9443,
+   "matched": "Chariots of Fire (1981)",
+   "subscription": [
+    "Howdy Amazon Channel"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/9443-chariots-of-fire/watch?locale=US"
+  },
+  {
+   "n": 55,
+   "year": 1982,
+   "title": "Gandhi",
+   "tmdb_id": 783,
+   "matched": "Gandhi (1982)",
+   "subscription": [
+    "Sony Pictures Core Amazon Channel"
+   ],
+   "free": [],
+   "ads": [
+    "YouTube Free"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/783-gandhi/watch?locale=US"
+  },
+  {
+   "n": 56,
+   "year": 1983,
+   "title": "Terms of Endearment",
+   "tmdb_id": 11050,
+   "matched": "Terms of Endearment (1983)",
+   "subscription": [
+    "MGM Plus",
+    "Paramount Plus Essential",
+    "Paramount Plus Premium",
+    "Paramount+ Amazon Channel",
+    "Paramount+ Roku Premium Channel",
+    "fuboTV"
+   ],
+   "free": [
+    "Hoopla",
+    "Kanopy"
+   ],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/11050-terms-of-endearment/watch?locale=US"
+  },
+  {
+   "n": 57,
+   "year": 1984,
+   "title": "Amadeus",
+   "tmdb_id": 279,
+   "matched": "Amadeus (1984)",
+   "subscription": [],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Plex",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/279-amadeus/watch?locale=US"
+  },
+  {
+   "n": 58,
+   "year": 1985,
+   "title": "Out of Africa",
+   "tmdb_id": 606,
+   "matched": "Out of Africa (1985)",
+   "subscription": [
+    "YouTube TV"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/606-out-of-africa/watch?locale=US"
+  },
+  {
+   "n": 59,
+   "year": 1986,
+   "title": "Platoon",
+   "tmdb_id": 792,
+   "matched": "Platoon (1986)",
+   "subscription": [
+    "Amazon Prime Video",
+    "Amazon Prime Video with Ads",
+    "MGM Plus",
+    "MGM Plus Roku Premium Channel",
+    "MGM+ Amazon Channel",
+    "Philo",
+    "fuboTV"
+   ],
+   "free": [
+    "Fawesome",
+    "Hoopla",
+    "Kanopy"
+   ],
+   "ads": [
+    "Amazon MX Player",
+    "Amazon Prime Video Free with Ads",
+    "Fandango at Home Free",
+    "The Roku Channel",
+    "Tubi TV"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Plex",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/792-platoon/watch?locale=US"
+  },
+  {
+   "n": 60,
+   "year": 1987,
+   "title": "The Last Emperor",
+   "tmdb_id": 746,
+   "matched": "The Last Emperor (1987)",
+   "subscription": [
+    "Cinemax Amazon Channel",
+    "Cinemax Apple TV channel",
+    "Criterion Channel",
+    "HBO Max",
+    "HBO Max Amazon Channel"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home"
+   ],
+   "link": "https://www.themoviedb.org/movie/746-the-last-emperor/watch?locale=US"
+  },
+  {
+   "n": 61,
+   "year": 1988,
+   "title": "Rain Man",
+   "tmdb_id": 380,
+   "matched": "Rain Man (1988)",
+   "subscription": [
+    "Cinemax Amazon Channel",
+    "Cinemax Apple TV channel",
+    "HBO Max",
+    "HBO Max Amazon Channel",
+    "MGM Plus",
+    "MGM+ Amazon Channel",
+    "Philo",
+    "fuboTV"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Plex",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/380-rain-man/watch?locale=US"
+  },
+  {
+   "n": 62,
+   "year": 1989,
+   "title": "Driving Miss Daisy",
+   "tmdb_id": 403,
+   "matched": "Driving Miss Daisy (1989)",
+   "subscription": [
+    "Howdy Amazon Channel"
+   ],
+   "free": [
+    "Hoopla"
+   ],
+   "ads": [
+    "Plex",
+    "The Roku Channel",
+    "Tubi TV"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/403-driving-miss-daisy/watch?locale=US"
+  },
+  {
+   "n": 63,
+   "year": 1990,
+   "title": "Dances with Wolves",
+   "tmdb_id": 581,
+   "matched": "Dances with Wolves (1990)",
+   "subscription": [
+    "MGM Plus",
+    "MGM Plus Roku Premium Channel",
+    "MGM+ Amazon Channel",
+    "Philo",
+    "YouTube TV",
+    "fuboTV"
+   ],
+   "free": [
+    "Fawesome",
+    "Hoopla"
+   ],
+   "ads": [
+    "The Roku Channel",
+    "Tubi TV"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Plex",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/581-dances-with-wolves/watch?locale=US"
+  },
+  {
+   "n": 64,
+   "year": 1991,
+   "title": "The Silence of the Lambs",
+   "tmdb_id": 274,
+   "matched": "The Silence of the Lambs (1991)",
+   "subscription": [
+    "MGM Plus",
+    "MGM+ Amazon Channel",
+    "Philo",
+    "fuboTV"
+   ],
+   "free": [
+    "Hoopla",
+    "Kanopy"
+   ],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Plex",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/274-the-silence-of-the-lambs/watch?locale=US"
+  },
+  {
+   "n": 65,
+   "year": 1992,
+   "title": "Unforgiven",
+   "tmdb_id": 33,
+   "matched": "Unforgiven (1992)",
+   "subscription": [],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/33-unforgiven/watch?locale=US"
+  },
+  {
+   "n": 66,
+   "year": 1993,
+   "title": "Schindler's List",
+   "tmdb_id": 424,
+   "matched": "Schindler's List (1993)",
+   "subscription": [
+    "Peacock Premium",
+    "Peacock Premium Plus"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/424-schindler-s-list/watch?locale=US"
+  },
+  {
+   "n": 67,
+   "year": 1994,
+   "title": "Forrest Gump",
+   "tmdb_id": 13,
+   "matched": "Forrest Gump (1994)",
+   "subscription": [
+    "Paramount Plus Essential",
+    "Paramount Plus Premium",
+    "Paramount+ Amazon Channel",
+    "YouTube TV",
+    "fuboTV"
+   ],
+   "free": [
+    "Kanopy"
+   ],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "FlixFling",
+    "Google Play Movies",
+    "JustWatch TV Store",
+    "Plex",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/13-forrest-gump/watch?locale=US"
+  },
+  {
+   "n": 68,
+   "year": 1995,
+   "title": "Braveheart",
+   "tmdb_id": 197,
+   "matched": "Braveheart (1995)",
+   "subscription": [
+    "Paramount Plus Essential",
+    "Paramount Plus Premium",
+    "Paramount+ Amazon Channel",
+    "Paramount+ Roku Premium Channel",
+    "fuboTV"
+   ],
+   "free": [],
+   "ads": [
+    "YouTube Free"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "FlixFling",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/197-braveheart/watch?locale=US"
+  },
+  {
+   "n": 69,
+   "year": 1996,
+   "title": "The English Patient",
+   "tmdb_id": 409,
+   "matched": "The English Patient (1996)",
+   "subscription": [
+    "Paramount Plus Essential",
+    "Paramount Plus Premium",
+    "Paramount+ Amazon Channel",
+    "Paramount+ Roku Premium Channel",
+    "fuboTV"
+   ],
+   "free": [
+    "Kanopy"
+   ],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "JustWatch TV Store",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/409-the-english-patient/watch?locale=US"
+  },
+  {
+   "n": 70,
+   "year": 1997,
+   "title": "Titanic",
+   "tmdb_id": 597,
+   "matched": "Titanic (1997)",
+   "subscription": [
+    "Apple TV",
+    "Apple TV Amazon Channel",
+    "Paramount Plus Essential",
+    "Paramount Plus Premium",
+    "Paramount+ Amazon Channel",
+    "YouTube TV"
+   ],
+   "free": [
+    "Kanopy"
+   ],
+   "ads": [
+    "Tubi TV",
+    "YouTube Free"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "FlixFling",
+    "Google Play Movies",
+    "Plex",
+    "Spectrum On Demand"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies"
+   ],
+   "link": "https://www.themoviedb.org/movie/597-titanic/watch?locale=US"
+  },
+  {
+   "n": 71,
+   "year": 1998,
+   "title": "Shakespeare in Love",
+   "tmdb_id": 1934,
+   "matched": "Shakespeare in Love (1998)",
+   "subscription": [
+    "MGM Plus",
+    "MGM+ Amazon Channel",
+    "Paramount Plus Essential",
+    "Paramount Plus Premium",
+    "Paramount+ Amazon Channel",
+    "Paramount+ Roku Premium Channel",
+    "Philo",
+    "fuboTV"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/1934-shakespeare-in-love/watch?locale=US"
+  },
+  {
+   "n": 72,
+   "year": 1999,
+   "title": "American Beauty",
+   "tmdb_id": 14,
+   "matched": "American Beauty (1999)",
+   "subscription": [],
+   "free": [
+    "Hoopla"
+   ],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "JustWatch TV Store",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/14-american-beauty/watch?locale=US"
+  },
+  {
+   "n": 73,
+   "year": 2000,
+   "title": "Gladiator",
+   "tmdb_id": 98,
+   "matched": "Gladiator (2000)",
+   "subscription": [
+    "Kanopy",
+    "Netflix",
+    "Netflix Standard with Ads",
+    "Paramount Plus Essential",
+    "Paramount Plus Premium",
+    "Paramount+ Amazon Channel",
+    "Peacock Premium",
+    "Peacock Premium Plus",
+    "YouTube TV"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "JustWatch TV Store",
+    "Plex",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/98-gladiator/watch?locale=US"
+  },
+  {
+   "n": 74,
+   "year": 2001,
+   "title": "A Beautiful Mind",
+   "tmdb_id": 453,
+   "matched": "A Beautiful Mind (2001)",
+   "subscription": [],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "FlixFling",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/453-a-beautiful-mind/watch?locale=US"
+  },
+  {
+   "n": 75,
+   "year": 2002,
+   "title": "Chicago",
+   "tmdb_id": 1574,
+   "matched": "Chicago (2002)",
+   "subscription": [
+    "Paramount Plus Essential",
+    "Paramount Plus Premium",
+    "Paramount+ Amazon Channel",
+    "Paramount+ Roku Premium Channel"
+   ],
+   "free": [
+    "Hoopla",
+    "Kanopy"
+   ],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "JustWatch TV Store",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/1574-chicago/watch?locale=US"
+  },
+  {
+   "n": 76,
+   "year": 2003,
+   "title": "The Lord of the Rings: The Return of the King",
+   "tmdb_id": 122,
+   "matched": "The Lord of the Rings: The Return of the King (2003)",
+   "subscription": [
+    "HBO Max",
+    "HBO Max Amazon Channel",
+    "YouTube TV"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Plex",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/122-the-lord-of-the-rings-the-return-of-the-king/watch?locale=US"
+  },
+  {
+   "n": 77,
+   "year": 2004,
+   "title": "Million Dollar Baby",
+   "tmdb_id": 70,
+   "matched": "Million Dollar Baby (2004)",
+   "subscription": [],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/70-million-dollar-baby/watch?locale=US"
+  },
+  {
+   "n": 78,
+   "year": 2005,
+   "title": "Crash",
+   "tmdb_id": 1640,
+   "matched": "Crash (2005)",
+   "subscription": [
+    "Howdy Amazon Channel",
+    "Lionsgate+ Amazon Channel"
+   ],
+   "free": [
+    "Hoopla",
+    "Kanopy"
+   ],
+   "ads": [
+    "Fandango at Home Free",
+    "The CW",
+    "The Roku Channel",
+    "Xumo Play"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Plex",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/1640-crash/watch?locale=US"
+  },
+  {
+   "n": 79,
+   "year": 2006,
+   "title": "The Departed",
+   "tmdb_id": 1422,
+   "matched": "The Departed (2006)",
+   "subscription": [],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/1422-the-departed/watch?locale=US"
+  },
+  {
+   "n": 80,
+   "year": 2007,
+   "title": "No Country for Old Men",
+   "tmdb_id": 6977,
+   "matched": "No Country for Old Men (2007)",
+   "subscription": [
+    "Paramount Plus Essential",
+    "Paramount Plus Premium",
+    "Paramount+ Amazon Channel",
+    "fuboTV"
+   ],
+   "free": [],
+   "ads": [
+    "YouTube Free"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "FlixFling",
+    "Google Play Movies",
+    "JustWatch TV Store",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/6977-no-country-for-old-men/watch?locale=US"
+  },
+  {
+   "n": 81,
+   "year": 2008,
+   "title": "Slumdog Millionaire",
+   "tmdb_id": 12405,
+   "matched": "Slumdog Millionaire (2008)",
+   "subscription": [],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home"
+   ],
+   "link": "https://www.themoviedb.org/movie/12405-slumdog-millionaire/watch?locale=US"
+  },
+  {
+   "n": 82,
+   "year": 2009,
+   "title": "The Hurt Locker",
+   "tmdb_id": 12162,
+   "matched": "The Hurt Locker (2008)",
+   "subscription": [
+    "Amazon Prime Video",
+    "Amazon Prime Video with Ads",
+    "Lionsgate+ Amazon Channel"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "FlixFling",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/12162-the-hurt-locker/watch?locale=US"
+  },
+  {
+   "n": 83,
+   "year": 2010,
+   "title": "The King's Speech",
+   "tmdb_id": 45269,
+   "matched": "The King's Speech (2010)",
+   "subscription": [
+    "Britbox Apple TV channel",
+    "Lionsgate+ Amazon Channel",
+    "Paramount Plus Premium",
+    "Paramount+ Amazon Channel",
+    "Paramount+ Roku Premium Channel",
+    "Wonder Project Amazon Channel",
+    "fuboTV"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/45269-the-king-s-speech/watch?locale=US"
+  },
+  {
+   "n": 84,
+   "year": 2011,
+   "title": "The Artist",
+   "tmdb_id": 74643,
+   "matched": "The Artist (2011)",
+   "subscription": [
+    "Lionsgate+ Amazon Channel"
+   ],
+   "free": [
+    "Fawesome",
+    "Hoopla",
+    "Kanopy"
+   ],
+   "ads": [
+    "Philo",
+    "Tubi TV",
+    "YouTube Free"
+   ],
+   "rent": [
+    "Amazon Prime Video",
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Prime Video",
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/74643-the-artist/watch?locale=US"
+  },
+  {
+   "n": 85,
+   "year": 2012,
+   "title": "Argo",
+   "tmdb_id": 68734,
+   "matched": "Argo (2012)",
+   "subscription": [
+    "Paramount Plus Essential",
+    "Paramount Plus Premium",
+    "Paramount+ Amazon Channel",
+    "Paramount+ Roku Premium Channel",
+    "fuboTV"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/68734-argo/watch?locale=US"
+  },
+  {
+   "n": 86,
+   "year": 2013,
+   "title": "12 Years a Slave",
+   "tmdb_id": 76203,
+   "matched": "12 Years a Slave (2013)",
+   "subscription": [],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/76203-12-years-a-slave/watch?locale=US"
+  },
+  {
+   "n": 87,
+   "year": 2014,
+   "title": "Birdman",
+   "tmdb_id": 194662,
+   "matched": "Birdman or (The Unexpected Virtue of Ignorance) (2014)",
+   "subscription": [
+    "HBO Max",
+    "HBO Max Amazon Channel"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/194662-birdman-or-the-unexpected-virtue-of-ignorance/watch?locale=US"
+  },
+  {
+   "n": 88,
+   "year": 2015,
+   "title": "Spotlight",
+   "tmdb_id": 314365,
+   "matched": "Spotlight (2015)",
+   "subscription": [
+    "Paramount Plus Essential",
+    "Paramount Plus Premium",
+    "Paramount+ Amazon Channel",
+    "Peacock Premium",
+    "Peacock Premium Plus",
+    "fuboTV"
+   ],
+   "free": [
+    "Kanopy"
+   ],
+   "ads": [
+    "Plex",
+    "Shout! Factory TV",
+    "The Roku Channel",
+    "Tubi TV",
+    "YouTube Free"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/314365-spotlight/watch?locale=US"
+  },
+  {
+   "n": 89,
+   "year": 2016,
+   "title": "Moonlight",
+   "tmdb_id": 376867,
+   "matched": "Moonlight (2016)",
+   "subscription": [
+    "Netflix",
+    "Netflix Standard with Ads"
+   ],
+   "free": [],
+   "ads": [
+    "YouTube Free"
+   ],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/376867-moonlight/watch?locale=US"
+  },
+  {
+   "n": 90,
+   "year": 2017,
+   "title": "The Shape of Water",
+   "tmdb_id": 399055,
+   "matched": "The Shape of Water (2017)",
+   "subscription": [
+    "Cinemax Amazon Channel",
+    "Cinemax Apple TV channel",
+    "HBO Max",
+    "HBO Max Amazon Channel"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/399055-the-shape-of-water/watch?locale=US"
+  },
+  {
+   "n": 91,
+   "year": 2018,
+   "title": "Green Book",
+   "tmdb_id": 490132,
+   "matched": "Green Book (2018)",
+   "subscription": [
+    "Netflix",
+    "Netflix Standard with Ads"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "FlixFling",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/490132-green-book/watch?locale=US"
+  },
+  {
+   "n": 92,
+   "year": 2019,
+   "title": "Parasite",
+   "tmdb_id": 496243,
+   "matched": "Parasite (2019)",
+   "subscription": [],
+   "free": [
+    "Kanopy"
+   ],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "FlixFling",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/496243-gisaengchung/watch?locale=US"
+  },
+  {
+   "n": 93,
+   "year": 2020,
+   "title": "Nomadland",
+   "tmdb_id": 581734,
+   "matched": "Nomadland (2021)",
+   "subscription": [],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/581734-nomadland/watch?locale=US"
+  },
+  {
+   "n": 94,
+   "year": 2021,
+   "title": "CODA",
+   "tmdb_id": 776503,
+   "matched": "CODA (2021)",
+   "subscription": [
+    "Apple TV",
+    "Apple TV Amazon Channel"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "FlixFling",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/776503-coda/watch?locale=US"
+  },
+  {
+   "n": 95,
+   "year": 2022,
+   "title": "Everything Everywhere All at Once",
+   "tmdb_id": 545611,
+   "matched": "Everything Everywhere All at Once (2022)",
+   "subscription": [],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Plex",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/545611-everything-everywhere-all-at-once/watch?locale=US"
+  },
+  {
+   "n": 96,
+   "year": 2023,
+   "title": "Oppenheimer",
+   "tmdb_id": 872585,
+   "matched": "Oppenheimer (2023)",
+   "subscription": [
+    "Peacock Premium",
+    "Peacock Premium Plus",
+    "YouTube TV"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "FlixFling",
+    "Google Play Movies",
+    "Spectrum On Demand",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/872585-oppenheimer/watch?locale=US"
+  },
+  {
+   "n": 97,
+   "year": 2024,
+   "title": "Anora",
+   "tmdb_id": 1064213,
+   "matched": "Anora (2024)",
+   "subscription": [
+    "Hulu"
+   ],
+   "free": [
+    "Kanopy"
+   ],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/1064213-anora/watch?locale=US"
+  },
+  {
+   "n": 98,
+   "year": 2025,
+   "title": "One Battle After Another",
+   "tmdb_id": 1054867,
+   "matched": "One Battle After Another (2025)",
+   "subscription": [
+    "Amazon Prime Video",
+    "Amazon Prime Video with Ads",
+    "HBO Max",
+    "HBO Max Amazon Channel",
+    "Howdy Amazon Channel"
+   ],
+   "free": [],
+   "ads": [],
+   "rent": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "Plex",
+    "YouTube"
+   ],
+   "buy": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Fandango At Home",
+    "Google Play Movies",
+    "YouTube"
+   ],
+   "link": "https://www.themoviedb.org/movie/1054867-one-battle-after-another/watch?locale=US"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+key format: v3 key (32 chars)
+  1 1927 Wings -> Wings (1927) id=28966 sub=0 free=6 ads=2 rent=5 buy=5
+  2 1929 The Broadway Melody -> The Broadway Melody (1929) id=65203 sub=0 free=4 ads=2 rent=5 buy=5
+  3 1930 All Quiet on the Western Front -> All Quiet on the Western Front (1930) id=143 sub=2 free=5 ads=7 rent=5 buy=5
+  4 1931 Cimarron -> Cimarron (1931) id=42861 sub=1 free=1 ads=0 rent=5 buy=5
+  5 1932 Grand Hotel -> Grand Hotel (1932) id=33680 sub=1 free=0 ads=3 rent=6 buy=5
+  6 1933 Cavalcade -> Cavalcade (1933) id=56164 sub=0 free=0 ads=0 rent=5 buy=5
+  7 1934 It Happened One Night -> It Happened One Night (1934) id=3078 sub=1 free=1 ads=2 rent=6 buy=5
+  8 1935 Mutiny on the Bounty -> Mutiny on the Bounty (1935) id=12311 sub=0 free=0 ads=0 rent=5 buy=5
+  9 1936 The Great Ziegfeld -> The Great Ziegfeld (1936) id=43277 sub=0 free=0 ads=0 rent=6 buy=5
+ 10 1937 The Life of Emile Zola -> The Life of Emile Zola (1937) id=43278 sub=0 free=0 ads=0 rent=5 buy=5
+ 11 1938 You Can't Take It with You -> You Can't Take It with You (1938) id=34106 sub=1 free=0 ads=1 rent=6 buy=5
+ 12 1939 Gone with the Wind -> Gone with the Wind (1939) id=770 sub=3 free=1 ads=0 rent=6 buy=4
+ 13 1940 Rebecca -> Rebecca (1940) id=223 sub=2 free=2 ads=1 rent=0 buy=0
+ 14 1941 How Green Was My Valley -> How Green Was My Valley (1941) id=43266 sub=0 free=0 ads=0 rent=5 buy=5
+ 15 1942 Mrs. Miniver -> Mrs. Miniver (1942) id=27367 sub=2 free=1 ads=3 rent=6 buy=5
+ 16 1942 Casablanca -> Casablanca (1943) id=289 sub=2 free=0 ads=0 rent=6 buy=5
+ 17 1944 Going My Way -> Going My Way (1944) id=17661 sub=2 free=0 ads=0 rent=5 buy=5
+ 18 1945 The Lost Weekend -> The Lost Weekend (1945) id=28580 sub=0 free=0 ads=1 rent=5 buy=5
+ 19 1946 The Best Years of Our Lives -> The Best Years of Our Lives (1946) id=887 sub=3 free=3 ads=4 rent=5 buy=5
+ 20 1947 Gentleman's Agreement -> Gentleman's Agreement (1947) id=33667 sub=0 free=0 ads=1 rent=5 buy=5
+ 21 1948 Hamlet -> Hamlet (1948) id=23383 sub=4 free=0 ads=6 rent=3 buy=3
+ 22 1949 All the King's Men -> All the King's Men (1949) id=25430 sub=0 free=0 ads=2 rent=5 buy=5
+ 23 1950 All About Eve -> All About Eve (1950) id=705 sub=4 free=0 ads=0 rent=5 buy=5
+ 24 1951 An American in Paris -> An American in Paris (1951) id=2769 sub=0 free=1 ads=0 rent=6 buy=5
+ 25 1952 The Greatest Show on Earth -> The Greatest Show on Earth (1952) id=27191 sub=5 free=0 ads=0 rent=5 buy=5
+ 26 1953 From Here to Eternity -> From Here to Eternity (1953) id=11426 sub=3 free=1 ads=1 rent=6 buy=5
+ 27 1954 On the Waterfront -> On the Waterfront (1954) id=654 sub=1 free=0 ads=1 rent=6 buy=5
+ 28 1955 Marty -> Marty (1955) id=15919 sub=2 free=1 ads=2 rent=6 buy=5
+ 29 1956 Around the World in 80 Days -> Around the World in 80 Days (1956) id=2897 sub=0 free=1 ads=1 rent=6 buy=5
+ 30 1957 The Bridge on the River Kwai -> The Bridge on the River Kwai (1957) id=826 sub=0 free=0 ads=0 rent=6 buy=5
+ 31 1958 Gigi -> Gigi (1958) id=17281 sub=0 free=0 ads=0 rent=6 buy=5
+ 32 1959 Ben-Hur -> Ben-Hur (1959) id=665 sub=1 free=0 ads=1 rent=5 buy=5
+ 33 1960 The Apartment -> The Apartment (1960) id=284 sub=8 free=2 ads=4 rent=7 buy=5
+ 34 1961 West Side Story -> West Side Story (1961) id=1725 sub=3 free=2 ads=4 rent=7 buy=5
+ 35 1962 Lawrence of Arabia -> Lawrence of Arabia (1962) id=947 sub=1 free=0 ads=1 rent=7 buy=5
+ 36 1963 Tom Jones -> Tom Jones (1963) id=5769 sub=3 free=0 ads=0 rent=3 buy=3
+ 37 1964 My Fair Lady -> My Fair Lady (1964) id=11113 sub=4 free=0 ads=1 rent=7 buy=5
+ 38 1965 The Sound of Music -> The Sound of Music (1965) id=15121 sub=1 free=0 ads=0 rent=5 buy=5
+ 39 1966 A Man for All Seasons -> A Man for All Seasons (1966) id=874 sub=0 free=1 ads=0 rent=6 buy=5
+ 40 1967 In the Heat of the Night -> In the Heat of the Night (1967) id=10633 sub=7 free=3 ads=3 rent=6 buy=5
+ 41 1968 Oliver! -> Oliver! (1968) id=17917 sub=1 free=1 ads=3 rent=6 buy=5
+ 42 1969 Midnight Cowboy -> Midnight Cowboy (1969) id=3116 sub=8 free=3 ads=3 rent=6 buy=5
+ 43 1970 Patton -> Patton (1970) id=11202 sub=1 free=0 ads=0 rent=6 buy=5
+ 44 1971 The French Connection -> The French Connection (1971) id=1051 sub=1 free=0 ads=0 rent=3 buy=5
+ 45 1972 The Godfather -> The Godfather (1972) id=238 sub=5 free=0 ads=0 rent=8 buy=5
+ 46 1973 The Sting -> The Sting (1973) id=9277 sub=3 free=0 ads=0 rent=5 buy=5
+ 47 1974 The Godfather Part II -> The Godfather Part II (1974) id=240 sub=5 free=0 ads=0 rent=9 buy=5
+ 48 1975 One Flew Over the Cuckoo's Nest -> One Flew Over the Cuckoo's Nest (1975) id=510 sub=0 free=0 ads=0 rent=5 buy=5
+ 49 1976 Rocky -> Rocky (1976) id=1366 sub=6 free=0 ads=0 rent=6 buy=5
+ 50 1977 Annie Hall -> Annie Hall (1977) id=703 sub=6 free=2 ads=5 rent=6 buy=5
+ 51 1978 The Deer Hunter -> The Deer Hunter (1978) id=11778 sub=2 free=0 ads=0 rent=6 buy=5
+ 52 1979 Kramer vs. Kramer -> Kramer vs. Kramer (1979) id=12102 sub=1 free=0 ads=0 rent=7 buy=5
+ 53 1980 Ordinary People -> Ordinary People (1980) id=16619 sub=1 free=2 ads=0 rent=6 buy=5
+ 54 1981 Chariots of Fire -> Chariots of Fire (1981) id=9443 sub=1 free=0 ads=0 rent=6 buy=5
+ 55 1982 Gandhi -> Gandhi (1982) id=783 sub=1 free=0 ads=1 rent=5 buy=5
+ 56 1983 Terms of Endearment -> Terms of Endearment (1983) id=11050 sub=6 free=2 ads=0 rent=6 buy=5
+ 57 1984 Amadeus -> Amadeus (1984) id=279 sub=0 free=0 ads=0 rent=6 buy=5
+ 58 1985 Out of Africa -> Out of Africa (1985) id=606 sub=1 free=0 ads=0 rent=5 buy=5
+ 59 1986 Platoon -> Platoon (1986) id=792 sub=7 free=3 ads=5 rent=7 buy=5
+ 60 1987 The Last Emperor -> The Last Emperor (1987) id=746 sub=5 free=0 ads=0 rent=3 buy=3
+ 61 1988 Rain Man -> Rain Man (1988) id=380 sub=8 free=0 ads=0 rent=7 buy=5
+ 62 1989 Driving Miss Daisy -> Driving Miss Daisy (1989) id=403 sub=1 free=1 ads=3 rent=6 buy=5
+ 63 1990 Dances with Wolves -> Dances with Wolves (1990) id=581 sub=6 free=2 ads=2 rent=7 buy=5
+ 64 1991 The Silence of the Lambs -> The Silence of the Lambs (1991) id=274 sub=4 free=2 ads=0 rent=6 buy=5
+ 65 1992 Unforgiven -> Unforgiven (1992) id=33 sub=0 free=0 ads=0 rent=6 buy=5
+ 66 1993 Schindler's List -> Schindler's List (1993) id=424 sub=2 free=0 ads=0 rent=5 buy=5
+ 67 1994 Forrest Gump -> Forrest Gump (1994) id=13 sub=5 free=1 ads=0 rent=9 buy=5
+ 68 1995 Braveheart -> Braveheart (1995) id=197 sub=5 free=0 ads=1 rent=7 buy=5
+ 69 1996 The English Patient -> The English Patient (1996) id=409 sub=5 free=1 ads=0 rent=7 buy=5
+ 70 1997 Titanic -> Titanic (1997) id=597 sub=6 free=1 ads=2 rent=7 buy=4
+ 71 1998 Shakespeare in Love -> Shakespeare in Love (1998) id=1934 sub=8 free=0 ads=0 rent=6 buy=5
+ 72 1999 American Beauty -> American Beauty (1999) id=14 sub=0 free=1 ads=0 rent=6 buy=5
+ 73 2000 Gladiator -> Gladiator (2000) id=98 sub=9 free=0 ads=0 rent=8 buy=5
+ 74 2001 A Beautiful Mind -> A Beautiful Mind (2001) id=453 sub=0 free=0 ads=0 rent=6 buy=5
+ 75 2002 Chicago -> Chicago (2002) id=1574 sub=4 free=2 ads=0 rent=6 buy=5
+ 76 2003 The Lord of the Rings: The Return of the King -> The Lord of the Rings: The Return of the King (2003) id=122 sub=3 free=0 ads=0 rent=7 buy=5
+ 77 2004 Million Dollar Baby -> Million Dollar Baby (2004) id=70 sub=0 free=0 ads=0 rent=5 buy=5
+ 78 2005 Crash -> Crash (2005) id=1640 sub=2 free=2 ads=4 rent=7 buy=5
+ 79 2006 The Departed -> The Departed (2006) id=1422 sub=0 free=0 ads=0 rent=6 buy=5
+ 80 2007 No Country for Old Men -> No Country for Old Men (2007) id=6977 sub=4 free=0 ads=1 rent=7 buy=5
+ 81 2008 Slumdog Millionaire -> Slumdog Millionaire (2008) id=12405 sub=0 free=0 ads=0 rent=3 buy=3
+ 82 2009 The Hurt Locker -> The Hurt Locker (2008) id=12162 sub=3 free=0 ads=0 rent=6 buy=5
+ 83 2010 The King's Speech -> The King's Speech (2010) id=45269 sub=7 free=0 ads=0 rent=5 buy=5
+ 84 2011 The Artist -> The Artist (2011) id=74643 sub=1 free=3 ads=3 rent=6 buy=6
+ 85 2012 Argo -> Argo (2012) id=68734 sub=5 free=0 ads=0 rent=6 buy=5
+ 86 2013 12 Years a Slave -> 12 Years a Slave (2013) id=76203 sub=0 free=0 ads=0 rent=6 buy=5
+ 87 2014 Birdman -> Birdman or (The Unexpected Virtue of Ignorance) (2014) id=194662 sub=2 free=0 ads=0 rent=5 buy=5
+ 88 2015 Spotlight -> Spotlight (2015) id=314365 sub=6 free=1 ads=5 rent=5 buy=5
+ 89 2016 Moonlight -> Moonlight (2016) id=376867 sub=2 free=0 ads=1 rent=6 buy=5
+ 90 2017 The Shape of Water -> The Shape of Water (2017) id=399055 sub=4 free=0 ads=0 rent=6 buy=5
+ 91 2018 Green Book -> Green Book (2018) id=490132 sub=2 free=0 ads=0 rent=6 buy=5
+ 92 2019 Parasite -> Parasite (2019) id=496243 sub=0 free=1 ads=0 rent=6 buy=5
+ 93 2020 Nomadland -> Nomadland (2021) id=581734 sub=0 free=0 ads=0 rent=4 buy=5
+ 94 2021 CODA -> CODA (2021) id=776503 sub=2 free=0 ads=0 rent=5 buy=4
+ 95 2022 Everything Everywhere All at Once -> Everything Everywhere All at Once (2022) id=545611 sub=0 free=0 ads=0 rent=7 buy=5
+ 96 2023 Oppenheimer -> Oppenheimer (2023) id=872585 sub=3 free=0 ads=0 rent=7 buy=5
+ 97 2024 Anora -> Anora (2024) id=1064213 sub=1 free=1 ads=0 rent=5 buy=5
+ 98 2025 One Battle After Another -> One Battle After Another (2025) id=1054867 sub=5 free=0 ads=0 rent=6 buy=5
+/home/runner/work/Car-data/Car-data/pipeline/oscars/build_streaming.py:167: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  stamp = datetime.datetime.utcnow().strftime("%Y-%m-%d")
+matched 98/98; with subscription 71; free or ads only 10; rent/buy only 17; nowhere 0
+exit=0
