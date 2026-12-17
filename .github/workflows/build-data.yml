@@ -1,0 +1,40 @@
+name: build-data
+
+# Downloads the DVSA anonymised MOT data and rebuilds the small aggregate
+# files in data/uk/. Runs when the pipeline changes or when started by hand.
+on:
+  push:
+    paths:
+      - 'pipeline/**'
+      - '.github/workflows/build-data.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-data
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build aggregates
+        shell: bash {0}
+        run: |
+          mkdir -p data/uk
+          bash pipeline/run.sh > data/uk/run_log.txt 2>&1
+          echo "exit=$?" >> data/uk/run_log.txt
+          tail -40 data/uk/run_log.txt
+      - name: Save results to the repository
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/uk
+          git commit -m "Rebuild UK aggregates" || echo "nothing to commit"
+          git pull --rebase
+          git push
