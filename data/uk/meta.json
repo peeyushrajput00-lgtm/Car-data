@@ -1,0 +1,26 @@
+{
+ "source": "DVSA anonymised MOT tests and results (Open Government Licence v3.0)",
+ "years": {
+  "2023": {
+   "usable": true,
+   "class4_result_rows": 39834324,
+   "class4_unique_tests": 39834324
+  },
+  "2024": {
+   "usable": true,
+   "class4_result_rows": 63127836,
+   "class4_unique_tests": 40181109
+  }
+ },
+ "min_model_tests": 2000,
+ "min_cell_tests": 100,
+ "latest_year": 2024,
+ "previous_year": 2023,
+ "models_kept": 844,
+ "normal_tests_latest_year": 33086697,
+ "normal_tests_in_kept_models": 31229181,
+ "vehicles_previous_year": 31330298,
+ "pairs_kept_models": 27616142,
+ "pair_same_model_share": 0.9998197167305255,
+ "seconds": 325
+}

@@ -1,0 +1,903 @@
+reg_year,category,n_tests
+1960,"Lamps, reflectors and electrical equipment",43
+1960,Brakes,38
+1960,Visibility,24
+1960,Suspension,24
+1960,"Body, chassis, structure",10
+1960,Steering,10
+1960,Tyres,4
+1960,Seat belts and supplementary restraint systems,2
+1960,Road Wheels,1
+1961,Brakes,56
+1961,"Lamps, reflectors and electrical equipment",39
+1961,Visibility,30
+1961,Suspension,17
+1961,"Body, chassis, structure",13
+1961,Steering,10
+1961,Tyres,4
+1961,Road Wheels,3
+1961,Seat belts and supplementary restraint systems,2
+1961,"Noise, emissions and leaks",1
+1961,Carrier,1
+1962,Brakes,38
+1962,"Lamps, reflectors and electrical equipment",37
+1962,Suspension,22
+1962,"Body, chassis, structure",20
+1962,Visibility,10
+1962,Steering,8
+1962,Tyres,2
+1962,Seat belts and supplementary restraint systems,1
+1962,Identification of the vehicle,1
+1963,"Lamps, reflectors and electrical equipment",69
+1963,Brakes,61
+1963,Visibility,34
+1963,Suspension,30
+1963,"Body, chassis, structure",22
+1963,Steering,15
+1963,Road Wheels,3
+1963,"Noise, emissions and leaks",3
+1963,Tyres,2
+1963,Seat belts and supplementary restraint systems,1
+1963,Identification of the vehicle,1
+1964,"Lamps, reflectors and electrical equipment",73
+1964,Brakes,71
+1964,Suspension,41
+1964,Visibility,40
+1964,Steering,25
+1964,"Body, chassis, structure",16
+1964,"Noise, emissions and leaks",8
+1964,Tyres,6
+1964,Seat belts and supplementary restraint systems,6
+1965,"Lamps, reflectors and electrical equipment",85
+1965,Brakes,64
+1965,Visibility,58
+1965,Steering,29
+1965,Suspension,28
+1965,"Body, chassis, structure",24
+1965,Tyres,10
+1965,"Noise, emissions and leaks",8
+1965,Seat belts and supplementary restraint systems,7
+1965,Road Wheels,3
+1965,Identification of the vehicle,1
+1966,"Lamps, reflectors and electrical equipment",106
+1966,Brakes,82
+1966,Suspension,53
+1966,Visibility,48
+1966,Steering,36
+1966,"Body, chassis, structure",33
+1966,"Noise, emissions and leaks",9
+1966,Seat belts and supplementary restraint systems,7
+1966,Tyres,7
+1966,Identification of the vehicle,2
+1966,Road Wheels,2
+1967,Brakes,124
+1967,"Lamps, reflectors and electrical equipment",121
+1967,Visibility,73
+1967,Suspension,53
+1967,"Body, chassis, structure",40
+1967,Steering,29
+1967,Tyres,11
+1967,"Noise, emissions and leaks",10
+1967,Seat belts and supplementary restraint systems,8
+1967,Identification of the vehicle,5
+1967,Road Wheels,5
+1967,Seat belt installation check,1
+1968,"Lamps, reflectors and electrical equipment",154
+1968,Brakes,129
+1968,Visibility,73
+1968,Suspension,61
+1968,Steering,43
+1968,"Body, chassis, structure",39
+1968,Tyres,13
+1968,Seat belts and supplementary restraint systems,10
+1968,"Noise, emissions and leaks",6
+1968,Road Wheels,5
+1968,Identification of the vehicle,1
+1968,Seat belt installation check,1
+1969,"Lamps, reflectors and electrical equipment",155
+1969,Brakes,118
+1969,Visibility,75
+1969,Suspension,67
+1969,Steering,40
+1969,"Body, chassis, structure",40
+1969,Tyres,14
+1969,Seat belts and supplementary restraint systems,9
+1969,"Noise, emissions and leaks",8
+1969,Road Wheels,4
+1969,Identification of the vehicle,2
+1970,"Lamps, reflectors and electrical equipment",161
+1970,Brakes,138
+1970,Visibility,86
+1970,Suspension,71
+1970,Steering,52
+1970,"Body, chassis, structure",49
+1970,Tyres,12
+1970,Seat belts and supplementary restraint systems,9
+1970,Road Wheels,7
+1970,"Noise, emissions and leaks",7
+1970,Identification of the vehicle,3
+1970,Speedometer and speed limiter,1
+1971,"Lamps, reflectors and electrical equipment",282
+1971,Brakes,166
+1971,Visibility,132
+1971,Suspension,99
+1971,"Body, chassis, structure",87
+1971,Steering,83
+1971,Tyres,19
+1971,Seat belts and supplementary restraint systems,16
+1971,"Noise, emissions and leaks",15
+1971,Identification of the vehicle,5
+1971,Road Wheels,2
+1971,Speedometer and speed limiter,2
+1972,"Lamps, reflectors and electrical equipment",327
+1972,Brakes,218
+1972,Visibility,171
+1972,Suspension,140
+1972,"Body, chassis, structure",102
+1972,Steering,74
+1972,Seat belts and supplementary restraint systems,28
+1972,"Noise, emissions and leaks",22
+1972,Tyres,20
+1972,Identification of the vehicle,4
+1972,Speedometer and speed limiter,3
+1972,Road Wheels,2
+1973,"Lamps, reflectors and electrical equipment",269
+1973,Brakes,213
+1973,Visibility,163
+1973,Suspension,127
+1973,"Body, chassis, structure",97
+1973,Steering,91
+1973,Tyres,24
+1973,Seat belts and supplementary restraint systems,23
+1973,"Noise, emissions and leaks",16
+1973,Identification of the vehicle,6
+1973,Road Wheels,3
+1973,Speedometer and speed limiter,2
+1973,Spare wheel condition,1
+1974,"Lamps, reflectors and electrical equipment",192
+1974,Brakes,135
+1974,Visibility,103
+1974,Suspension,82
+1974,"Body, chassis, structure",58
+1974,Steering,51
+1974,Seat belts and supplementary restraint systems,17
+1974,"Noise, emissions and leaks",9
+1974,Identification of the vehicle,6
+1974,Tyres,5
+1974,Speedometer and speed limiter,2
+1975,"Lamps, reflectors and electrical equipment",127
+1975,Brakes,77
+1975,Visibility,68
+1975,Suspension,52
+1975,"Body, chassis, structure",39
+1975,"Noise, emissions and leaks",38
+1975,Steering,34
+1975,Tyres,13
+1975,Seat belts and supplementary restraint systems,11
+1975,Identification of the vehicle,3
+1975,Road Wheels,3
+1976,"Lamps, reflectors and electrical equipment",157
+1976,Brakes,85
+1976,"Noise, emissions and leaks",78
+1976,Visibility,74
+1976,Suspension,61
+1976,"Body, chassis, structure",41
+1976,Steering,32
+1976,Seat belts and supplementary restraint systems,7
+1976,Identification of the vehicle,5
+1976,Tyres,5
+1976,Road Wheels,3
+1977,"Lamps, reflectors and electrical equipment",140
+1977,"Noise, emissions and leaks",83
+1977,Brakes,81
+1977,Visibility,71
+1977,Suspension,43
+1977,Steering,41
+1977,"Body, chassis, structure",38
+1977,Tyres,10
+1977,Seat belts and supplementary restraint systems,6
+1977,Road Wheels,2
+1977,Identification of the vehicle,1
+1977,Speedometer and speed limiter,1
+1978,"Lamps, reflectors and electrical equipment",186
+1978,Brakes,115
+1978,Visibility,107
+1978,"Noise, emissions and leaks",101
+1978,Suspension,59
+1978,"Body, chassis, structure",49
+1978,Steering,42
+1978,Tyres,16
+1978,Seat belts and supplementary restraint systems,12
+1978,Identification of the vehicle,4
+1978,Road Wheels,3
+1978,Speedometer and speed limiter,1
+1979,"Lamps, reflectors and electrical equipment",185
+1979,Brakes,146
+1979,Visibility,122
+1979,"Noise, emissions and leaks",100
+1979,Suspension,99
+1979,"Body, chassis, structure",80
+1979,Steering,50
+1979,Tyres,20
+1979,Seat belts and supplementary restraint systems,13
+1979,Identification of the vehicle,7
+1979,Speedometer and speed limiter,3
+1980,"Lamps, reflectors and electrical equipment",189
+1980,Brakes,121
+1980,"Noise, emissions and leaks",104
+1980,Visibility,99
+1980,Suspension,75
+1980,"Body, chassis, structure",67
+1980,Steering,38
+1980,Tyres,17
+1980,Seat belts and supplementary restraint systems,15
+1980,Identification of the vehicle,6
+1980,Spare wheel condition,1
+1981,"Lamps, reflectors and electrical equipment",213
+1981,Brakes,125
+1981,"Noise, emissions and leaks",98
+1981,Visibility,86
+1981,Suspension,81
+1981,"Body, chassis, structure",68
+1981,Steering,41
+1981,Tyres,18
+1981,Seat belts and supplementary restraint systems,17
+1981,Identification of the vehicle,7
+1981,Road Wheels,3
+1981,Speedometer and speed limiter,1
+1982,"Lamps, reflectors and electrical equipment",239
+1982,Brakes,137
+1982,Visibility,123
+1982,Suspension,110
+1982,"Body, chassis, structure",92
+1982,"Noise, emissions and leaks",82
+1982,Steering,48
+1982,Tyres,32
+1982,Seat belts and supplementary restraint systems,23
+1982,Identification of the vehicle,9
+1982,Road Wheels,3
+1982,Speedometer and speed limiter,2
+1982,Carrier,1
+1982,Seat belt installation check,1
+1983,"Lamps, reflectors and electrical equipment",400
+1983,Brakes,282
+1983,Suspension,199
+1983,"Noise, emissions and leaks",172
+1983,Visibility,172
+1983,"Body, chassis, structure",169
+1983,Steering,85
+1983,Tyres,41
+1983,Seat belts and supplementary restraint systems,34
+1983,Identification of the vehicle,18
+1983,Speedometer and speed limiter,4
+1983,Road Wheels,3
+1984,"Lamps, reflectors and electrical equipment",912
+1984,Brakes,549
+1984,Suspension,462
+1984,Visibility,399
+1984,"Body, chassis, structure",382
+1984,"Noise, emissions and leaks",243
+1984,Steering,224
+1984,Tyres,96
+1984,Seat belts and supplementary restraint systems,95
+1984,Identification of the vehicle,30
+1984,Road Wheels,15
+1984,Speedometer and speed limiter,8
+1984,Spare wheel condition,1
+1984,Seat belt installation check,1
+1985,"Lamps, reflectors and electrical equipment",1253
+1985,Brakes,751
+1985,Suspension,696
+1985,"Body, chassis, structure",586
+1985,Visibility,558
+1985,"Noise, emissions and leaks",399
+1985,Steering,323
+1985,Tyres,131
+1985,Seat belts and supplementary restraint systems,124
+1985,Identification of the vehicle,62
+1985,Speedometer and speed limiter,14
+1985,Road Wheels,9
+1986,"Lamps, reflectors and electrical equipment",1713
+1986,Brakes,957
+1986,Suspension,831
+1986,"Body, chassis, structure",805
+1986,Visibility,753
+1986,"Noise, emissions and leaks",530
+1986,Steering,431
+1986,Tyres,185
+1986,Seat belts and supplementary restraint systems,144
+1986,Identification of the vehicle,71
+1986,Road Wheels,20
+1986,Speedometer and speed limiter,18
+1986,Buses and coaches supplementary tests,2
+1986,Seat belt installation check,2
+1986,Spare wheel condition,1
+1987,"Lamps, reflectors and electrical equipment",1885
+1987,Brakes,1091
+1987,Suspension,977
+1987,"Body, chassis, structure",831
+1987,Visibility,722
+1987,"Noise, emissions and leaks",617
+1987,Steering,461
+1987,Tyres,223
+1987,Seat belts and supplementary restraint systems,185
+1987,Identification of the vehicle,77
+1987,Road Wheels,18
+1987,Speedometer and speed limiter,11
+1987,Carrier,1
+1987,Buses and coaches supplementary tests,1
+1987,Seat belt installation check,1
+1988,"Lamps, reflectors and electrical equipment",2290
+1988,Brakes,1391
+1988,Suspension,1130
+1988,"Body, chassis, structure",1101
+1988,Visibility,968
+1988,"Noise, emissions and leaks",741
+1988,Steering,548
+1988,Tyres,276
+1988,Seat belts and supplementary restraint systems,198
+1988,Identification of the vehicle,89
+1988,Speedometer and speed limiter,29
+1988,Road Wheels,21
+1988,Seat belt installation check,2
+1988,Carrier,1
+1989,"Lamps, reflectors and electrical equipment",3087
+1989,Brakes,1998
+1989,Suspension,1664
+1989,"Body, chassis, structure",1521
+1989,Visibility,1225
+1989,"Noise, emissions and leaks",1044
+1989,Steering,724
+1989,Tyres,405
+1989,Seat belts and supplementary restraint systems,318
+1989,Identification of the vehicle,143
+1989,Speedometer and speed limiter,32
+1989,Road Wheels,28
+1989,Seat belt installation check,5
+1989,Carrier,3
+1989,Spare wheel condition,3
+1990,"Lamps, reflectors and electrical equipment",3349
+1990,Brakes,2192
+1990,Suspension,1798
+1990,"Body, chassis, structure",1668
+1990,Visibility,1371
+1990,"Noise, emissions and leaks",1047
+1990,Steering,770
+1990,Tyres,424
+1990,Seat belts and supplementary restraint systems,352
+1990,Identification of the vehicle,126
+1990,Road Wheels,50
+1990,Speedometer and speed limiter,19
+1990,Seat belt installation check,1
+1990,Buses and coaches supplementary tests,1
+1990,Carrier,1
+1990,Spare wheel condition,1
+1991,"Lamps, reflectors and electrical equipment",3055
+1991,Brakes,2127
+1991,Suspension,1750
+1991,"Body, chassis, structure",1686
+1991,Visibility,1256
+1991,"Noise, emissions and leaks",884
+1991,Steering,780
+1991,Tyres,405
+1991,Seat belts and supplementary restraint systems,351
+1991,Identification of the vehicle,139
+1991,Road Wheels,37
+1991,Speedometer and speed limiter,25
+1991,Seat belt installation check,5
+1991,Buses and coaches supplementary tests,1
+1991,Spare wheel condition,1
+1992,"Lamps, reflectors and electrical equipment",3030
+1992,Brakes,2014
+1992,"Body, chassis, structure",1671
+1992,Suspension,1666
+1992,Visibility,1185
+1992,"Noise, emissions and leaks",1046
+1992,Steering,736
+1992,Tyres,465
+1992,Seat belts and supplementary restraint systems,363
+1992,Identification of the vehicle,130
+1992,Road Wheels,31
+1992,Speedometer and speed limiter,23
+1992,Carrier,5
+1992,Seat belt installation check,2
+1992,Spare wheel condition,1
+1993,"Lamps, reflectors and electrical equipment",3259
+1993,Brakes,2179
+1993,"Body, chassis, structure",1875
+1993,Suspension,1849
+1993,"Noise, emissions and leaks",1388
+1993,Visibility,1279
+1993,Steering,797
+1993,Tyres,497
+1993,Seat belts and supplementary restraint systems,436
+1993,Identification of the vehicle,114
+1993,Road Wheels,41
+1993,Speedometer and speed limiter,23
+1993,Seat belt installation check,2
+1993,Carrier,2
+1993,Buses and coaches supplementary tests,1
+1993,Spare wheel condition,1
+1994,"Lamps, reflectors and electrical equipment",3702
+1994,Brakes,2457
+1994,Suspension,2233
+1994,"Body, chassis, structure",2176
+1994,Visibility,1498
+1994,"Noise, emissions and leaks",1458
+1994,Steering,882
+1994,Tyres,627
+1994,Seat belts and supplementary restraint systems,589
+1994,Identification of the vehicle,143
+1994,Road Wheels,39
+1994,Speedometer and speed limiter,15
+1994,Spare wheel condition,3
+1994,Seat belt installation check,2
+1994,Buses and coaches supplementary tests,1
+1994,Carrier,1
+1995,"Lamps, reflectors and electrical equipment",4651
+1995,Brakes,3180
+1995,Suspension,3086
+1995,"Body, chassis, structure",2773
+1995,Visibility,1881
+1995,"Noise, emissions and leaks",1860
+1995,Steering,1139
+1995,Tyres,817
+1995,Seat belts and supplementary restraint systems,760
+1995,Identification of the vehicle,220
+1995,Road Wheels,57
+1995,Speedometer and speed limiter,17
+1995,Seat belt installation check,6
+1995,Carrier,5
+1995,Spare wheel condition,4
+1995,Buses and coaches supplementary tests,2
+1996,"Lamps, reflectors and electrical equipment",5587
+1996,Brakes,3963
+1996,Suspension,3849
+1996,"Body, chassis, structure",3375
+1996,"Noise, emissions and leaks",2436
+1996,Visibility,2379
+1996,Steering,1330
+1996,Tyres,1080
+1996,Seat belts and supplementary restraint systems,1010
+1996,Identification of the vehicle,248
+1996,Road Wheels,87
+1996,Speedometer and speed limiter,16
+1996,Seat belt installation check,3
+1996,Spare wheel condition,2
+1996,Buses and coaches supplementary tests,1
+1997,"Lamps, reflectors and electrical equipment",7708
+1997,Suspension,5709
+1997,Brakes,5609
+1997,"Body, chassis, structure",4634
+1997,"Noise, emissions and leaks",3359
+1997,Visibility,3134
+1997,Steering,1828
+1997,Tyres,1741
+1997,Seat belts and supplementary restraint systems,1515
+1997,Identification of the vehicle,347
+1997,Road Wheels,111
+1997,Speedometer and speed limiter,19
+1997,Carrier,5
+1997,Spare wheel condition,4
+1997,Seat belt installation check,4
+1997,Buses and coaches supplementary tests,2
+1998,"Lamps, reflectors and electrical equipment",10198
+1998,Suspension,7837
+1998,Brakes,7503
+1998,"Body, chassis, structure",5905
+1998,"Noise, emissions and leaks",4490
+1998,Visibility,4121
+1998,Tyres,2531
+1998,Steering,2262
+1998,Seat belts and supplementary restraint systems,2051
+1998,Identification of the vehicle,494
+1998,Road Wheels,146
+1998,Speedometer and speed limiter,28
+1998,Spare wheel condition,10
+1998,Seat belt installation check,8
+1998,Carrier,4
+1998,Buses and coaches supplementary tests,4
+1999,"Lamps, reflectors and electrical equipment",13138
+1999,Suspension,10418
+1999,Brakes,9760
+1999,"Body, chassis, structure",7576
+1999,"Noise, emissions and leaks",5726
+1999,Visibility,5452
+1999,Tyres,3291
+1999,Steering,2993
+1999,Seat belts and supplementary restraint systems,2698
+1999,Identification of the vehicle,624
+1999,Road Wheels,238
+1999,Speedometer and speed limiter,28
+1999,Seat belt installation check,9
+1999,Spare wheel condition,8
+1999,Carrier,6
+1999,Buses and coaches supplementary tests,2
+2000,"Lamps, reflectors and electrical equipment",18522
+2000,Suspension,14767
+2000,Brakes,13462
+2000,"Body, chassis, structure",10194
+2000,"Noise, emissions and leaks",8031
+2000,Visibility,7727
+2000,Tyres,5022
+2000,Steering,4185
+2000,Seat belts and supplementary restraint systems,3420
+2000,Identification of the vehicle,864
+2000,Road Wheels,315
+2000,Speedometer and speed limiter,29
+2000,Carrier,15
+2000,Spare wheel condition,12
+2000,Seat belt installation check,10
+2000,Buses and coaches supplementary tests,4
+2001,"Lamps, reflectors and electrical equipment",31082
+2001,Suspension,24671
+2001,Brakes,21909
+2001,"Body, chassis, structure",15746
+2001,Visibility,12376
+2001,"Noise, emissions and leaks",11101
+2001,Tyres,8796
+2001,Steering,6610
+2001,Seat belts and supplementary restraint systems,5140
+2001,Identification of the vehicle,1283
+2001,Road Wheels,538
+2001,Speedometer and speed limiter,50
+2001,Seat belt installation check,24
+2001,Carrier,23
+2001,Spare wheel condition,14
+2001,Buses and coaches supplementary tests,10
+2002,"Lamps, reflectors and electrical equipment",51817
+2002,Suspension,38906
+2002,Brakes,34638
+2002,"Body, chassis, structure",24746
+2002,Visibility,19299
+2002,"Noise, emissions and leaks",16900
+2002,Tyres,14697
+2002,Steering,10376
+2002,Seat belts and supplementary restraint systems,7960
+2002,Identification of the vehicle,2001
+2002,Road Wheels,903
+2002,Speedometer and speed limiter,68
+2002,Carrier,33
+2002,Seat belt installation check,27
+2002,Spare wheel condition,26
+2002,Buses and coaches supplementary tests,13
+2003,"Lamps, reflectors and electrical equipment",77741
+2003,Suspension,58841
+2003,Brakes,50709
+2003,"Body, chassis, structure",34019
+2003,Visibility,28184
+2003,"Noise, emissions and leaks",27205
+2003,Tyres,22485
+2003,Steering,16216
+2003,Seat belts and supplementary restraint systems,10634
+2003,Identification of the vehicle,2824
+2003,Road Wheels,1542
+2003,Speedometer and speed limiter,75
+2003,Seat belt installation check,47
+2003,Carrier,47
+2003,Spare wheel condition,30
+2003,Buses and coaches supplementary tests,21
+2004,"Lamps, reflectors and electrical equipment",105415
+2004,Suspension,83045
+2004,Brakes,68015
+2004,"Body, chassis, structure",44616
+2004,Visibility,37768
+2004,"Noise, emissions and leaks",36579
+2004,Tyres,32015
+2004,Steering,22822
+2004,Seat belts and supplementary restraint systems,14935
+2004,Identification of the vehicle,3344
+2004,Road Wheels,2201
+2004,Speedometer and speed limiter,82
+2004,Carrier,79
+2004,Spare wheel condition,59
+2004,Seat belt installation check,54
+2004,Buses and coaches supplementary tests,26
+2005,"Lamps, reflectors and electrical equipment",136816
+2005,Suspension,108594
+2005,Brakes,87542
+2005,"Body, chassis, structure",57367
+2005,Visibility,47770
+2005,Tyres,43849
+2005,"Noise, emissions and leaks",43813
+2005,Steering,26637
+2005,Seat belts and supplementary restraint systems,18465
+2005,Identification of the vehicle,4106
+2005,Road Wheels,3293
+2005,Carrier,96
+2005,Speedometer and speed limiter,80
+2005,Spare wheel condition,76
+2005,Seat belt installation check,61
+2005,Buses and coaches supplementary tests,36
+2006,"Lamps, reflectors and electrical equipment",182237
+2006,Suspension,145045
+2006,Brakes,111179
+2006,"Body, chassis, structure",74851
+2006,Tyres,61499
+2006,Visibility,61278
+2006,"Noise, emissions and leaks",56580
+2006,Steering,30487
+2006,Seat belts and supplementary restraint systems,22471
+2006,Identification of the vehicle,5220
+2006,Road Wheels,4825
+2006,Carrier,115
+2006,Speedometer and speed limiter,101
+2006,Seat belt installation check,95
+2006,Spare wheel condition,90
+2006,Buses and coaches supplementary tests,40
+2007,"Lamps, reflectors and electrical equipment",230491
+2007,Suspension,188358
+2007,Brakes,133277
+2007,"Body, chassis, structure",89198
+2007,Tyres,81639
+2007,Visibility,76987
+2007,"Noise, emissions and leaks",72401
+2007,Steering,39766
+2007,Seat belts and supplementary restraint systems,24938
+2007,Road Wheels,6508
+2007,Identification of the vehicle,6244
+2007,Carrier,114
+2007,Seat belt installation check,108
+2007,Speedometer and speed limiter,105
+2007,Spare wheel condition,87
+2007,Buses and coaches supplementary tests,49
+2008,"Lamps, reflectors and electrical equipment",239916
+2008,Suspension,203909
+2008,Brakes,137995
+2008,"Body, chassis, structure",91542
+2008,Tyres,89948
+2008,Visibility,80270
+2008,"Noise, emissions and leaks",76542
+2008,Steering,41006
+2008,Seat belts and supplementary restraint systems,23493
+2008,Road Wheels,7215
+2008,Identification of the vehicle,6401
+2008,Speedometer and speed limiter,125
+2008,Carrier,116
+2008,Seat belt installation check,84
+2008,Spare wheel condition,81
+2008,Buses and coaches supplementary tests,56
+2009,"Lamps, reflectors and electrical equipment",262756
+2009,Suspension,227114
+2009,Brakes,143909
+2009,Tyres,103763
+2009,Visibility,88819
+2009,"Body, chassis, structure",85580
+2009,"Noise, emissions and leaks",77894
+2009,Steering,44424
+2009,Seat belts and supplementary restraint systems,20628
+2009,Road Wheels,7872
+2009,Identification of the vehicle,6644
+2009,Seat belt installation check,87
+2009,Carrier,86
+2009,Spare wheel condition,81
+2009,Speedometer and speed limiter,74
+2009,Buses and coaches supplementary tests,48
+2010,"Lamps, reflectors and electrical equipment",286041
+2010,Suspension,246413
+2010,Brakes,157266
+2010,Tyres,116513
+2010,Visibility,93760
+2010,"Body, chassis, structure",87667
+2010,"Noise, emissions and leaks",75796
+2010,Steering,53130
+2010,Seat belts and supplementary restraint systems,20707
+2010,Road Wheels,8869
+2010,Identification of the vehicle,6837
+2010,Spare wheel condition,117
+2010,Seat belt installation check,101
+2010,Carrier,98
+2010,Speedometer and speed limiter,58
+2010,Buses and coaches supplementary tests,31
+2011,"Lamps, reflectors and electrical equipment",271473
+2011,Suspension,237467
+2011,Brakes,149893
+2011,Tyres,120053
+2011,Visibility,89299
+2011,"Body, chassis, structure",79825
+2011,"Noise, emissions and leaks",64601
+2011,Steering,50754
+2011,Seat belts and supplementary restraint systems,18985
+2011,Road Wheels,8629
+2011,Identification of the vehicle,6662
+2011,Spare wheel condition,103
+2011,Seat belt installation check,99
+2011,Carrier,87
+2011,Speedometer and speed limiter,47
+2011,Buses and coaches supplementary tests,28
+2012,"Lamps, reflectors and electrical equipment",272340
+2012,Suspension,233007
+2012,Brakes,149048
+2012,Tyres,128815
+2012,Visibility,90530
+2012,"Body, chassis, structure",77733
+2012,"Noise, emissions and leaks",64479
+2012,Steering,49672
+2012,Seat belts and supplementary restraint systems,17771
+2012,Road Wheels,9074
+2012,Identification of the vehicle,6681
+2012,Seat belt installation check,74
+2012,Carrier,68
+2012,Spare wheel condition,67
+2012,Speedometer and speed limiter,34
+2012,Buses and coaches supplementary tests,30
+2013,"Lamps, reflectors and electrical equipment",278871
+2013,Suspension,235593
+2013,Brakes,155613
+2013,Tyres,144282
+2013,Visibility,98983
+2013,"Body, chassis, structure",73351
+2013,"Noise, emissions and leaks",67628
+2013,Steering,55561
+2013,Seat belts and supplementary restraint systems,17604
+2013,Road Wheels,9371
+2013,Identification of the vehicle,6849
+2013,Seat belt installation check,101
+2013,Carrier,70
+2013,Spare wheel condition,58
+2013,Speedometer and speed limiter,39
+2013,Buses and coaches supplementary tests,28
+2014,"Lamps, reflectors and electrical equipment",259299
+2014,Suspension,218892
+2014,Tyres,168537
+2014,Brakes,158826
+2014,Visibility,104498
+2014,"Noise, emissions and leaks",69525
+2014,"Body, chassis, structure",69350
+2014,Steering,56327
+2014,Seat belts and supplementary restraint systems,16762
+2014,Road Wheels,9405
+2014,Identification of the vehicle,6765
+2014,Seat belt installation check,94
+2014,Carrier,84
+2014,Spare wheel condition,61
+2014,Speedometer and speed limiter,26
+2014,Buses and coaches supplementary tests,25
+2015,"Lamps, reflectors and electrical equipment",221163
+2015,Suspension,195116
+2015,Tyres,183233
+2015,Brakes,148957
+2015,Visibility,102460
+2015,"Noise, emissions and leaks",66132
+2015,"Body, chassis, structure",57282
+2015,Steering,45207
+2015,Seat belts and supplementary restraint systems,14925
+2015,Road Wheels,9115
+2015,Identification of the vehicle,6898
+2015,Carrier,97
+2015,Seat belt installation check,93
+2015,Spare wheel condition,76
+2015,Speedometer and speed limiter,30
+2015,Buses and coaches supplementary tests,29
+2016,"Lamps, reflectors and electrical equipment",184554
+2016,Tyres,175389
+2016,Suspension,160638
+2016,Brakes,129640
+2016,Visibility,95448
+2016,"Noise, emissions and leaks",58281
+2016,"Body, chassis, structure",47308
+2016,Steering,34457
+2016,Seat belts and supplementary restraint systems,12543
+2016,Road Wheels,8668
+2016,Identification of the vehicle,6614
+2016,Carrier,87
+2016,Seat belt installation check,85
+2016,Spare wheel condition,56
+2016,Buses and coaches supplementary tests,22
+2016,Speedometer and speed limiter,17
+2017,Tyres,156399
+2017,"Lamps, reflectors and electrical equipment",139898
+2017,Suspension,109313
+2017,Brakes,106822
+2017,Visibility,88116
+2017,"Noise, emissions and leaks",45371
+2017,"Body, chassis, structure",31716
+2017,Steering,19351
+2017,Seat belts and supplementary restraint systems,10080
+2017,Road Wheels,7819
+2017,Identification of the vehicle,6101
+2017,Seat belt installation check,76
+2017,Spare wheel condition,76
+2017,Carrier,67
+2017,Speedometer and speed limiter,26
+2017,Buses and coaches supplementary tests,11
+2018,Tyres,139277
+2018,"Lamps, reflectors and electrical equipment",112966
+2018,Brakes,85948
+2018,Visibility,81066
+2018,Suspension,60519
+2018,"Noise, emissions and leaks",33215
+2018,"Body, chassis, structure",20403
+2018,Steering,17105
+2018,Seat belts and supplementary restraint systems,9299
+2018,Road Wheels,6036
+2018,Identification of the vehicle,5376
+2018,Seat belt installation check,73
+2018,Spare wheel condition,55
+2018,Carrier,50
+2018,Speedometer and speed limiter,23
+2018,Buses and coaches supplementary tests,13
+2019,Tyres,129342
+2019,"Lamps, reflectors and electrical equipment",93730
+2019,Visibility,80397
+2019,Brakes,71338
+2019,Suspension,34654
+2019,"Noise, emissions and leaks",25422
+2019,"Body, chassis, structure",12724
+2019,Seat belts and supplementary restraint systems,8866
+2019,Steering,7963
+2019,Identification of the vehicle,5335
+2019,Road Wheels,5267
+2019,Seat belt installation check,68
+2019,Spare wheel condition,54
+2019,Carrier,49
+2019,Speedometer and speed limiter,14
+2019,Buses and coaches supplementary tests,8
+2020,Tyres,86935
+2020,Visibility,60212
+2020,"Lamps, reflectors and electrical equipment",51316
+2020,Brakes,38022
+2020,Suspension,16696
+2020,"Noise, emissions and leaks",13032
+2020,"Body, chassis, structure",5872
+2020,Seat belts and supplementary restraint systems,5245
+2020,Identification of the vehicle,3511
+2020,Road Wheels,3066
+2020,Steering,2580
+2020,Carrier,51
+2020,Seat belt installation check,48
+2020,Spare wheel condition,30
+2020,Speedometer and speed limiter,18
+2020,Buses and coaches supplementary tests,15
+2021,Tyres,96351
+2021,Visibility,55917
+2021,"Lamps, reflectors and electrical equipment",54622
+2021,Brakes,31806
+2021,Suspension,11739
+2021,"Noise, emissions and leaks",8477
+2021,Seat belts and supplementary restraint systems,6501
+2021,"Body, chassis, structure",5382
+2021,Identification of the vehicle,4250
+2021,Road Wheels,2751
+2021,Steering,1632
+2021,Seat belt installation check,80
+2021,Spare wheel condition,52
+2021,Carrier,50
+2021,Buses and coaches supplementary tests,8
+2021,Speedometer and speed limiter,6
+2022,Tyres,3727
+2022,"Lamps, reflectors and electrical equipment",2458
+2022,Visibility,1418
+2022,Brakes,804
+2022,Suspension,634
+2022,Seat belts and supplementary restraint systems,271
+2022,"Noise, emissions and leaks",257
+2022,"Body, chassis, structure",171
+2022,Identification of the vehicle,125
+2022,Road Wheels,125
+2022,Steering,67
+2022,Carrier,2
+2022,Spare wheel condition,2
+2023,Tyres,711
+2023,"Lamps, reflectors and electrical equipment",510
+2023,Visibility,210
+2023,Brakes,112
+2023,Suspension,82
+2023,Seat belts and supplementary restraint systems,60
+2023,"Body, chassis, structure",36
+2023,"Noise, emissions and leaks",35
+2023,Identification of the vehicle,27
+2023,Road Wheels,15
+2023,Steering,12
+2023,Buses and coaches supplementary tests,1
+2023,Speedometer and speed limiter,1
+2024,"Lamps, reflectors and electrical equipment",71
+2024,Tyres,29
+2024,Visibility,16
+2024,Brakes,10
+2024,Suspension,8
+2024,Seat belts and supplementary restraint systems,7
+2024,"Noise, emissions and leaks",6
+2024,"Body, chassis, structure",3
+2024,Steering,1
+2024,Road Wheels,1
