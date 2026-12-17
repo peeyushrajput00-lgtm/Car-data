@@ -1,0 +1,750 @@
+started: Thu Dec 17 11:49:35 UTC 2026
+4
+               total        used        free      shared  buff/cache   available
+Mem:              15           0          14           0           0          14
+/dev/root       145G   58G   87G  40% /
+download lookup.zip exit=0
+download results.zip exit=0
+download items.zip exit=0
+downloads done: Thu Dec 17 11:50:56 UTC 2026
+total 2159872
+drwxr-xr-x 2 runner runner       4096 Dec 17 11:50 .
+drwxr-xr-x 6 runner runner       4096 Dec 17 11:49 ..
+-rw-r--r-- 1 runner runner  680168954 Dec 17 11:50 items.zip
+-rw-r--r-- 1 runner runner     254053 Dec 17 11:49 lookup.zip
+-rw-r--r-- 1 runner runner 1531265132 Dec 17 11:50 results.zip
+===== lookup.zip contents
+Archive:  lookup.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+  3560191  2023-03-16 13:53   item_detail.csv
+   142641  2023-03-16 14:43   item_group.csv
+      261  2023-03-16 14:44   mdr_fuel_types.csv
+     2744  2023-03-16 14:44   mdr_rfr_location.csv
+      132  2023-03-16 14:45   mdr_test_outcome.csv
+      146  2023-03-16 14:46   mdr_test_type.csv
+---------                     -------
+  3706115                     6 files
+===== results.zip contents
+Archive:  results.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+        0  2025-05-02 11:28   MOT testing data results (2024)/
+618359557  2025-05-02 09:09   MOT testing data results (2024)/test_result_202408.csv
+      176  2025-05-02 09:09   __MACOSX/MOT testing data results (2024)/._test_result_202408.csv
+697962876  2025-05-02 09:09   MOT testing data results (2024)/test_result_202409.csv
+      176  2025-05-02 09:09   __MACOSX/MOT testing data results (2024)/._test_result_202409.csv
+643735116  2025-05-02 09:09   MOT testing data results (2024)/test_result_202407.csv
+      176  2025-05-02 09:09   __MACOSX/MOT testing data results (2024)/._test_result_202407.csv
+461414007  2025-05-02 09:10   MOT testing data results (2024)/test_result_202412.csv
+      176  2025-05-02 09:10   __MACOSX/MOT testing data results (2024)/._test_result_202412.csv
+589975953  2025-05-02 09:09   MOT testing data results (2024)/test_result_202406.csv
+      176  2025-05-02 09:09   __MACOSX/MOT testing data results (2024)/._test_result_202406.csv
+738264492  2025-05-02 09:09   MOT testing data results (2024)/test_result_202410.csv
+      176  2025-05-02 09:09   __MACOSX/MOT testing data results (2024)/._test_result_202410.csv
+585781764  2025-05-02 09:09   MOT testing data results (2024)/test_result_202404.csv
+      176  2025-05-02 09:09   __MACOSX/MOT testing data results (2024)/._test_result_202404.csv
+573877268  2025-05-02 09:09   MOT testing data results (2024)/test_result_202405.csv
+      176  2025-05-02 09:09   __MACOSX/MOT testing data results (2024)/._test_result_202405.csv
+639520725  2025-05-02 09:09   MOT testing data results (2024)/test_result_202411.csv
+      176  2025-05-02 09:09   __MACOSX/MOT testing data results (2024)/._test_result_202411.csv
+701850612  2025-05-02 09:09   MOT testing data results (2024)/test_result_202401.csv
+      232  2025-05-02 09:09   __MACOSX/MOT testing data results (2024)/._test_result_202401.csv
+670508209  2025-05-02 09:09   MOT testing data results (2024)/test_result_202402.csv
+      176  2025-05-02 09:09   __MACOSX/MOT testing data results (2024)/._test_result_202402.csv
+746398297  2025-05-02 09:09   MOT testing data results (2024)/test_result_202403.csv
+      176  2025-05-02 09:09   __MACOSX/MOT testing data results (2024)/._test_result_202403.csv
+---------                     -------
+7667651044                     25 files
+===== items.zip contents
+Archive:  items.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+        0  2025-04-25 09:33   MOT Testing data failure item (2024)/
+492780497  2025-03-25 09:50   MOT Testing data failure item (2024)/test_item_202401.csv
+      176  2025-03-25 09:50   __MACOSX/MOT Testing data failure item (2024)/._test_item_202401.csv
+481371035  2025-03-25 09:50   MOT Testing data failure item (2024)/test_item_202403.csv
+      176  2025-03-25 09:50   __MACOSX/MOT Testing data failure item (2024)/._test_item_202403.csv
+452237243  2025-03-25 09:50   MOT Testing data failure item (2024)/test_item_202402.csv
+      176  2025-03-25 09:50   __MACOSX/MOT Testing data failure item (2024)/._test_item_202402.csv
+320742396  2025-03-25 09:51   MOT Testing data failure item (2024)/test_item_202412.csv
+      176  2025-03-25 09:51   __MACOSX/MOT Testing data failure item (2024)/._test_item_202412.csv
+376731914  2025-03-25 09:50   MOT Testing data failure item (2024)/test_item_202406.csv
+      176  2025-03-25 09:50   __MACOSX/MOT Testing data failure item (2024)/._test_item_202406.csv
+425531486  2025-03-25 09:50   MOT Testing data failure item (2024)/test_item_202407.csv
+      176  2025-03-25 09:50   __MACOSX/MOT Testing data failure item (2024)/._test_item_202407.csv
+363133204  2025-03-25 09:50   MOT Testing data failure item (2024)/test_item_202405.csv
+      176  2025-03-25 09:50   __MACOSX/MOT Testing data failure item (2024)/._test_item_202405.csv
+459043102  2025-03-25 09:51   MOT Testing data failure item (2024)/test_item_202411.csv
+      176  2025-03-25 09:51   __MACOSX/MOT Testing data failure item (2024)/._test_item_202411.csv
+522160651  2025-03-25 09:50   MOT Testing data failure item (2024)/test_item_202410.csv
+      176  2025-03-25 09:50   __MACOSX/MOT Testing data failure item (2024)/._test_item_202410.csv
+383426407  2025-03-25 09:50   MOT Testing data failure item (2024)/test_item_202404.csv
+      176  2025-03-25 09:50   __MACOSX/MOT Testing data failure item (2024)/._test_item_202404.csv
+458246518  2025-03-25 09:50   MOT Testing data failure item (2024)/test_item_202409.csv
+      176  2025-03-25 09:50   __MACOSX/MOT Testing data failure item (2024)/._test_item_202409.csv
+411574874  2025-03-25 09:50   MOT Testing data failure item (2024)/test_item_202408.csv
+      176  2025-03-25 09:50   __MACOSX/MOT Testing data failure item (2024)/._test_item_202408.csv
+---------                     -------
+5146981439                     25 files
+----- lookup :: item_detail.csv
+rfr_id|test_class_id|test_item_id|minor_item|rfr_deficiency_category|rfr_desc|rfr_loc_marker|rfr_insp_manual_desc|rfr_advisory_text|test_item_set_section_id
+4|1|3|Y|Pre-EU Directive|missing|N|an obligatory lamp missing||1
+4|2|3|Y|Pre-EU Directive|missing|N|an obligatory lamp missing||1
+5|1|3|Y|Pre-EU Directive|damaged and function impaired|N|so damaged or deteriorated that its function is impaired|damaged but function not impaired|1
+5|2|3|Y|Pre-EU Directive|damaged and function impaired|N|so damaged or deteriorated that its function is impaired|damaged but function not impaired|1
+6|1|3|Y|Pre-EU Directive|deteriorated and function impaired|N|so damaged or deteriorated that its function is impaired|deteriorated but function not impaired|1
+6|2|3|Y|Pre-EU Directive|deteriorated and function impaired|N|so damaged or deteriorated that its function is impaired|deteriorated but function not impaired|1
+7|1|3|Y|Pre-EU Directive|insecure|N|an insecure lamp||1
+7|2|3|Y|Pre-EU Directive|insecure|N|an insecure lamp||1
+8|1|3|Y|Pre-EU Directive|obscured more than 50%|N|is obscured or does not face the front or rear as appropriate|obscured but not more than 50%|1
+8|2|3|Y|Pre-EU Directive|obscured mo
+----- lookup :: item_group.csv
+test_item_id|test_class_id|parent_id|test_item_set_section_id|item_name
+0|1|0|0|Vehicle
+0|2|0|0|Vehicle
+0|3|0|0|Vehicle
+0|4|0|0|Vehicle
+0|5|0|0|Vehicle
+0|7|0|0|Vehicle
+1|1|0|1|Motorcycle lighting and signalling
+1|2|0|1|Motorcycle lighting and signalling
+2|1|1|1|Position lamps
+2|2|1|1|Position lamps
+3|1|2|1|Motorcycle front
+3|2|2|1|Motorcycle front
+4|1|2|1|Motorcycle rear
+4|2|2|1|Motorcycle rear
+5|1|2|1|Sidecar front
+5|2|2|1|Sidecar front
+6|1|2|1|Sidecar rear
+6|2|2|1|Sidecar rear
+7|1|2|1|Switch
+7|2|2|1|Switch
+9|1|2|1|All position lamps
+9|2|2|1|All position lamps
+14|1|1|1|Headlamps
+14|2|1|1|Headlamps
+15|1|14|1|Headlamp defects which don't require an aim check on retest
+15|2|14|1|Headlamp defects which don't require an aim check on retest
+16|1|15|1|Headlamp
+16|2|15|1|Headlamp
+17|1|15|1|Switch
+17|2|15|1|Switch
+18|1|15|1|Dipswitch
+18|2|15|1|Dipswitch
+19|1|14|1|Headlamp defects which do require an aim check on retest
+19|2|14|1|Headlamp defects which do require an aim check on retest
+20|1|19|1|Headlamp
+20|2|19|1|Headlamp
+21|1|19|1|Switch
+21|2|19|1|Switch
+22|1|19|1|Dipswitch
+22|2|19|1|Dipswitch
+23|1|1|1|Stop lamp
+23|2|1|1|Stop lamp
+26|1|1|1|Rear reflectors
+26|2|1|1|Rear reflectors
+33|1|1|1
+----- lookup :: mdr_fuel_types.csv
+type_code|fuel_type
+CN|Compressed Natural Gas (CNG)
+DI|Diesel
+ED|Electric Diesel
+EL|Electric
+FC|Fuel Cells
+GA|Gas
+GB|Gas Bi-Fuel
+GD|Gas Diesel
+HY|Hybrid Electric (Clean)
+LN|Liquefied Natural Gas (LNG)
+LP|Liquefied Petrolum Gas (LPG)
+OT|Other
+PE|Petrol
+ST|Steam
+
+----- lookup :: mdr_rfr_location.csv
+id|lateral|longitudinal|vertical
+1|||
+3|Nearside||
+5|Offside||
+7||Front|
+9||Rear|
+11|Centre|Front|Upper
+13|Nearside|Rear|
+15|Centre||
+17|Offside|Rear|
+19|Offside|Rear|Outer
+21|Nearside||Outer
+23|Offside||Outer
+25|Nearside|Front|
+27|Offside|Front|
+29|||Upper
+31|Nearside|Front|Lower
+33|Offside|Front|Lower
+35|Nearside Outer||
+37|Nearside|Front|Inner
+39|Nearside|Front|Upper
+41|Nearside Inner|Front|Upper
+43|Offside Inner|Front|Upper
+45|Offside|Rear|Lower
+47|Centre|Front|
+49|Offside|Front|Upper
+51|Nearside||Lower
+53|Nearside Outer|Rear|
+55|Offside Outer|Rear|
+57|Offside|Front|Outer
+59|Offside Inner|Rear|
+61|Inner|Rear|
+63||Front|Inner
+65|Offside Outer||
+67|Centre|Rear|
+69|Nearside|Front|Outer
+71||Front|Lower
+73|Centre|Rear|Lower
+75|Nearside||Inner
+77||Front|Upper
+79|Nearside Inner|Front|
+81||Rear|Inner
+83|Offside||Lower
+85|Nearside Inner||
+87|Nearside|Rear|Inner
+89|Offside Inner|Front|
+91|Nearside Outer|Rear|Lower
+93|Nearside Outer|Front|
+95|Offside Outer|Front|
+97|Offside Inner||
+99|Nearside|Rear|Lower
+101|Nearside Inner|Front|Lower
+103|Offside Inner|Front|Lower
+105|Nearside|Rear|Upper
+107|Offside|Rear|Upper
+109|Centre|Front|Outer
+111|Nearside||Upper
+113|Centre||Upper
+115|Offside||Inner
+----- lookup :: mdr_test_outcome.csv
+result_code|result
+ABA|Abandoned
+ABR|Aborted
+ABRVE|Aborted by VE
+F|Failed
+P|Passed
+R|Refused
+PRS|Pass with Rectification at Station
+
+----- lookup :: mdr_test_type.csv
+type_code|test_type
+EI|Inverted Appeal
+ES|Statutory Appeal
+NT|Normal Test
+PL|Partial Retest Left VTS
+PV|Partial Retest Repaired at VTS
+RT|Re-Test
+
+----- results :: MOT testing data results (2024)/test_result_202408.csv
+test_id,vehicle_id,test_date,test_class_id,test_type,test_result,test_mileage,postcode_area,make,model,colour,fuel_type,cylinder_capacity,first_use_date,completed_date
+982603987,596187188,2024-08-19,4,NT,P,65494.0,HG,BENTLEY,CONTINENTAL,SILVER,PE,5998,2006-03-01,2024-08-19T14:10:35.000Z
+982603987,596187188,2024-08-19,4,NT,P,65494.0,HG,BENTLEY,CONTINENTAL,SILVER,PE,5998,2006-03-01,2024-08-19T14:10:35.000Z
+982603987,596187188,2024-08-19,4,NT,P,65494.0,HG,BENTLEY,CONTINENTAL,SILVER,PE,5998,2006-03-01,2024-08-19T14:10:35.000Z
+982603987,596187188,2024-08-19,4,NT,P,65494.0,HG,BENTLEY,CONTINENTAL,SILVER,PE,5998,2006-03-01,2024-08-19T14:10:35.000Z
+982603987,596187188,2024-08-19,4,NT,P,65494.0,HG,BENTLEY,CONTINENTAL,SILVER,PE,5998,2006-03-01,2024-08-19T14:10:35.000Z
+982603987,596187188,2024-08-19,4,NT,P,65494.0,HG,BENTLEY,CONTINENTAL,SILVER,PE,5998,2006-03-01,2024-08-19T14:10:35.000Z
+1291945795,612166328,2024-08-14,4,NT,P,74332.0,KT,MAZDA,BONGO,GREY,PE,1990,2014-07-09,2024-08-14T12:16:30.000Z
+586368239,1305536184,2024-08-28,4,NT,P,120736.0,NG,TOYOTA,RAV-4,SILVER,PE,1998,2006-05-08,2024-08-28T16:20:51.000Z
+1729136711,1116709168,2024-08-19,4,NT,P,117160.0,BN,AUDI,A4,SILVER,DI,1968,2010-10-29,
+----- results :: __MACOSX/MOT testing data results (2024)/._test_result_202408.csv
+    Mac OS X            	   2   ~      °                                      ATTR       °   ˜                     ˜     com.apple.quarantine q/0081;6814a024;Chrome; 
+----- results :: MOT testing data results (2024)/test_result_202409.csv
+test_id,vehicle_id,test_date,test_class_id,test_type,test_result,test_mileage,postcode_area,make,model,colour,fuel_type,cylinder_capacity,first_use_date,completed_date
+835038169,523158622,2024-09-12,4,NT,P,112217.0,CF,MERCEDES-BENZ,CLS,BLACK,DI,2987,2006-10-11,2024-09-12T15:42:01.000Z
+1193289041,498008818,2024-09-13,2,NT,P,50299.0,TN,BMW,R SERIES,BLACK,PE,1130,2000-06-23,2024-09-13T09:27:25.000Z
+1193289041,498008818,2024-09-13,2,NT,P,50299.0,TN,BMW,R SERIES,BLACK,PE,1130,2000-06-23,2024-09-13T09:27:25.000Z
+1319949593,706112722,2024-09-05,4,NT,P,110251.0,DL,SEAT,IBIZA,GREY,PE,1198,2003-09-02,2024-09-05T11:24:12.000Z
+1846492495,827676856,2024-09-28,4,RT,P,122310.0,IP,HYUNDAI,TUCSON,BLACK,DI,1991,2009-03-01,2024-09-28T08:54:16.000Z
+762497223,827676856,2024-09-26,4,NT,F,122308.0,IP,HYUNDAI,TUCSON,BLACK,DI,1991,2009-03-01,2024-09-26T10:44:22.000Z
+1870027915,59819252,2024-09-28,4,NT,P,120070.0,CT,FIAT,500,WHITE,DI,1248,2008-09-29,2024-09-28T13:45:26.000Z
+1596117685,772476898,2024-09-25,4,NT,P,190641.0,PO,VOLKSWAGEN,GOLF,BLACK,DI,1896,2008-12-17,2024-09-25T14:50:18.000Z
+512133975,384533400,2024-09-23,4,NT,F,182436.0,DE,VOLVO,V70,BLACK,DI,2401,2005-03-31,2024-09-23T11:27:13.000Z
+512133975,
+----- results :: __MACOSX/MOT testing data results (2024)/._test_result_202409.csv
+    Mac OS X            	   2   ~      °                                      ATTR       °   ˜                     ˜     com.apple.quarantine q/0081;6814a024;Chrome; 
+----- results :: MOT testing data results (2024)/test_result_202407.csv
+test_id,vehicle_id,test_date,test_class_id,test_type,test_result,test_mileage,postcode_area,make,model,colour,fuel_type,cylinder_capacity,first_use_date,completed_date
+225895737,273365964,2024-07-04,4,NT,P,5932.0,CB,FERRARI,458,BLACK,PE,4497,2010-09-11,2024-07-04T10:34:13.000Z
+1585232485,209343656,2024-07-22,4,NT,F,195222.0,NN,VOLKSWAGEN,GOLF,BLACK,DI,1896,2002-07-26,2024-07-22T09:46:56.000Z
+805857489,209343656,2024-07-22,4,RT,P,195233.0,NN,VOLKSWAGEN,GOLF,BLACK,DI,1896,2002-07-26,2024-07-22T13:33:17.000Z
+1262684069,151103718,2024-07-10,4,NT,P,133948.0,DL,VOLKSWAGEN,GOLF,SILVER,DI,1896,2008-12-17,2024-07-10T10:14:13.000Z
+156664123,324890788,2024-07-26,4,NT,P,50301.0,SO,FORD,FOCUS,RED,PE,1596,2011-09-05,2024-07-26T14:01:17.000Z
+156664123,324890788,2024-07-26,4,NT,P,50301.0,SO,FORD,FOCUS,RED,PE,1596,2011-09-05,2024-07-26T14:01:17.000Z
+371108329,775335120,2024-07-01,4,NT,P,51808.0,BH,SUZUKI,SWIFT,RED,PE,1490,2005-05-20,2024-07-01T09:10:23.000Z
+1887595997,459331790,2024-07-26,7,NT,PRS,206249.0,CO,FORD,TRANSIT,MULTI-COLOUR,DI,2198,2011-07-11,2024-07-26T07:32:23.000Z
+1887595997,459331790,2024-07-26,7,NT,PRS,206249.0,CO,FORD,TRANSIT,MULTI-COLOUR,DI,2198,2011-07-11,2024-07-26T07:32:23.000Z
+----- results :: __MACOSX/MOT testing data results (2024)/._test_result_202407.csv
+    Mac OS X            	   2   ~      °                                      ATTR       °   ˜                     ˜     com.apple.quarantine q/0081;6814a024;Chrome; 
+----- results :: MOT testing data results (2024)/test_result_202412.csv
+test_id,vehicle_id,test_date,test_class_id,test_type,test_result,test_mileage,postcode_area,make,model,colour,fuel_type,cylinder_capacity,first_use_date,completed_date
+349100259,716520988,2024-12-13,4,NT,P,153502.0,BS,BMW,3 SERIES,SILVER,PE,1995,2007-06-23,2024-12-13T11:13:22.000Z
+349100259,716520988,2024-12-13,4,NT,P,153502.0,BS,BMW,3 SERIES,SILVER,PE,1995,2007-06-23,2024-12-13T11:13:22.000Z
+1303559603,557897630,2024-12-11,4,NT,F,131772.0,HP,MERCEDES-BENZ,C,BLACK,DI,2148,2008-10-17,2024-12-11T21:59:15.000Z
+1303559603,557897630,2024-12-11,4,NT,F,131772.0,HP,MERCEDES-BENZ,C,BLACK,DI,2148,2008-10-17,2024-12-11T21:59:15.000Z
+1303559603,557897630,2024-12-11,4,NT,F,131772.0,HP,MERCEDES-BENZ,C,BLACK,DI,2148,2008-10-17,2024-12-11T21:59:15.000Z
+1450552721,14997156,2024-12-04,4,RT,P,112315.0,WF,VAUXHALL,ASTRA,SILVER,PE,1364,2008-02-20,2024-12-04T13:52:33.000Z
+1130295643,14997156,2024-12-02,4,NT,F,112294.0,WF,VAUXHALL,ASTRA,SILVER,PE,1364,2008-02-20,2024-12-02T16:00:12.000Z
+539693017,328294284,2024-12-13,4,NT,F,120235.0,S,HONDA,JAZZ,SILVER,PE,1339,2005-12-09,2024-12-13T15:25:03.000Z
+1799925409,328294284,2024-12-16,4,RT,P,120240.0,S,HONDA,JAZZ,SILVER,PE,1339,2005-12-09,2024-12-16T10:40:41.000
+----- results :: __MACOSX/MOT testing data results (2024)/._test_result_202412.csv
+    Mac OS X            	   2   ~      °                                      ATTR       °   ˜                     ˜     com.apple.quarantine q/0081;6814a024;Chrome; 
+----- results :: MOT testing data results (2024)/test_result_202406.csv
+test_id,vehicle_id,test_date,test_class_id,test_type,test_result,test_mileage,postcode_area,make,model,colour,fuel_type,cylinder_capacity,first_use_date,completed_date
+312458681,273208826,2024-06-06,4,NT,P,47093.0,WA,TRIUMPH,TR6,GREEN,PE,2498,1999-06-04,2024-06-06T13:59:10.000Z
+1406125389,960065646,2024-06-07,4,NT,PRS,121658.0,HP,FORD,FOCUS,GREY,PE,1596,2007-08-13,2024-06-07T14:01:36.000Z
+1406125389,960065646,2024-06-07,4,NT,PRS,121658.0,HP,FORD,FOCUS,GREY,PE,1596,2007-08-13,2024-06-07T14:01:36.000Z
+6874143,813499428,2024-06-26,4,NT,P,23571.0,LN,MERCEDES-BENZ,SL,RED,PE,2960,1993-01-13,2024-06-26T12:52:30.000Z
+6874143,813499428,2024-06-26,4,NT,P,23571.0,LN,MERCEDES-BENZ,SL,RED,PE,2960,1993-01-13,2024-06-26T12:52:30.000Z
+6874143,813499428,2024-06-26,4,NT,P,23571.0,LN,MERCEDES-BENZ,SL,RED,PE,2960,1993-12-31,2024-06-26T12:52:30.000Z
+6874143,813499428,2024-06-26,4,NT,P,23571.0,LN,MERCEDES-BENZ,SL,RED,PE,2960,1993-12-31,2024-06-26T12:52:30.000Z
+1364252095,654469098,2024-06-27,4,NT,P,149073.0,IP,VOLKSWAGEN,GOLF,SILVER,DI,1896,2003-07-31,2024-06-27T09:14:25.000Z
+1428795429,1277702648,2024-06-27,4,NT,P,62341.0,TR,FORD,FUSION,BLACK,PE,1388,2008-07-30,2024-06-27T10:37:36.000Z
+1428795429,12777
+----- results :: __MACOSX/MOT testing data results (2024)/._test_result_202406.csv
+    Mac OS X            	   2   ~      °                                      ATTR       °   ˜                     ˜     com.apple.quarantine q/0081;6814a024;Chrome; 
+----- results :: MOT testing data results (2024)/test_result_202410.csv
+test_id,vehicle_id,test_date,test_class_id,test_type,test_result,test_mileage,postcode_area,make,model,colour,fuel_type,cylinder_capacity,first_use_date,completed_date
+1271618943,252401046,2024-10-24,4,NT,P,221524.0,KA,VOLVO,V70,SILVER,DI,2401,2006-07-04,2024-10-24T08:11:52.000Z
+1271618943,252401046,2024-10-24,4,NT,P,221524.0,KA,VOLVO,V70,SILVER,DI,2401,2006-07-04,2024-10-24T08:11:52.000Z
+1628152387,21194432,2024-10-08,4,NT,P,128632.0,CO,FORD,FOCUS,SILVER,PE,1596,2005-03-15,2024-10-08T09:54:30.000Z
+1628152387,21194432,2024-10-08,4,NT,P,128632.0,CO,FORD,FOCUS,SILVER,PE,1596,2005-03-15,2024-10-08T09:54:30.000Z
+1175395139,332414728,2024-10-18,4,NT,F,120685.0,TN,HYUNDAI,I30,BLUE,DI,1591,2011-06-30,2024-10-18T10:39:18.000Z
+1175395139,332414728,2024-10-18,4,NT,F,120685.0,TN,HYUNDAI,I30,BLUE,DI,1591,2011-06-30,2024-10-18T10:39:18.000Z
+1159868893,384533400,2024-10-03,4,RT,P,182504.0,DE,VOLVO,V70,BLACK,DI,2401,2005-03-31,2024-10-03T11:39:25.000Z
+1159868893,384533400,2024-10-03,4,RT,P,182504.0,DE,VOLVO,V70,BLACK,DI,2401,2005-03-31,2024-10-03T11:39:25.000Z
+507588069,279826792,2024-10-23,4,NT,P,131401.0,NN,VOLKSWAGEN,GOLF,BLUE,DI,1896,2007-04-20,2024-10-23T12:12:23.000Z
+429391399,1163299604,20
+----- results :: __MACOSX/MOT testing data results (2024)/._test_result_202410.csv
+    Mac OS X            	   2   ~      °                                      ATTR       °   ˜                     ˜     com.apple.quarantine q/0081;6814a024;Chrome; 
+----- results :: MOT testing data results (2024)/test_result_202404.csv
+test_id,vehicle_id,test_date,test_class_id,test_type,test_result,test_mileage,postcode_area,make,model,colour,fuel_type,cylinder_capacity,first_use_date,completed_date
+59663267,1366789998,2024-04-03,4,NT,P,141697.0,CO,BMW,3 SERIES,SILVER,PE,1796,2006-09-08,2024-04-03T13:37:48.000Z
+1448784563,864331258,2024-04-13,4,NT,F,118780.0,PO,FORD,FOCUS,BLACK,PE,1596,2009-03-02,2024-04-13T11:55:03.000Z
+1179978285,864331258,2024-04-16,4,RT,P,118780.0,PO,FORD,FOCUS,BLACK,PE,1596,2009-03-02,2024-04-16T13:56:06.000Z
+511655339,126584616,2024-04-01,4,NT,P,158697.0,HP,VOLVO,V70,BLUE,DI,2401,2009-05-07,2024-04-01T20:08:22.000Z
+511655339,126584616,2024-04-01,4,NT,P,158697.0,HP,VOLVO,V70,BLUE,DI,2401,2009-05-07,2024-04-01T20:08:22.000Z
+511655339,126584616,2024-04-01,4,NT,P,158697.0,HP,VOLVO,V70,BLUE,DI,2401,2009-05-07,2024-04-01T20:08:22.000Z
+775550141,192795288,2024-04-02,4,NT,F,158374.0,CB,VOLKSWAGEN,GOLF,GREY,DI,1896,2002-12-09,2024-04-02T12:04:32.000Z
+26270209,57116684,2024-04-12,4,NT,P,66210.0,NR,FORD,FOCUS,BLUE,PE,1596,2011-09-01,2024-04-12T09:05:00.000Z
+1289899253,1392042582,2024-04-17,4,NT,F,103206.0,CH,ROVER,620,RED,PE,1997,1996-05-01,2024-04-17T11:39:52.000Z
+1289899253,1392042582,2024-04-17,4,
+----- results :: __MACOSX/MOT testing data results (2024)/._test_result_202404.csv
+    Mac OS X            	   2   ~      °                                      ATTR       °   ˜                     ˜     com.apple.quarantine q/0081;6814a024;Chrome; 
+----- results :: MOT testing data results (2024)/test_result_202405.csv
+test_id,vehicle_id,test_date,test_class_id,test_type,test_result,test_mileage,postcode_area,make,model,colour,fuel_type,cylinder_capacity,first_use_date,completed_date
+1282026067,1366195484,2024-05-18,4,NT,P,155907.0,SE,FORD,FOCUS,BLUE,PE,1596,2008-04-04,2024-05-18T10:31:23.000Z
+1282026067,1366195484,2024-05-18,4,NT,P,155907.0,SE,FORD,FOCUS,BLUE,PE,1596,2008-04-04,2024-05-18T10:31:23.000Z
+1524760253,1168987128,2024-05-24,4,NT,P,140597.0,CF,VOLKSWAGEN,GOLF,BLACK,DI,1896,2007-03-09,2024-05-24T13:18:22.000Z
+1552484479,1294649236,2024-05-15,2,NT,P,38665.0,PE,HARLEY-DAVIDSON,FLSTFI,YELLOW,PE,1450,2006-04-18,2024-05-15T11:32:44.000Z
+750721771,1427070580,2024-05-04,4,NT,PRS,102302.0,WV,BMW,118,BLACK,DI,1995,2010-03-31,2024-05-04T11:39:02.000Z
+1196073041,101145156,2024-05-29,4,RT,P,135875.0,NR,KIA,PICANTO,SILVER,PE,999,2009-06-06,2024-05-29T16:01:07.000Z
+1196073041,101145156,2024-05-29,4,RT,P,135875.0,NR,KIA,PICANTO,SILVER,PE,999,2009-06-06,2024-05-29T16:01:07.000Z
+1196073041,101145156,2024-05-29,4,RT,P,135875.0,NR,KIA,PICANTO,SILVER,PE,999,2009-06-06,2024-05-29T16:01:07.000Z
+1939219353,101145156,2024-05-29,4,NT,F,135862.0,NR,KIA,PICANTO,SILVER,PE,999,2009-06-06,2024-05-29T11:18:31.000Z
+19
+----- results :: __MACOSX/MOT testing data results (2024)/._test_result_202405.csv
+    Mac OS X            	   2   ~      °                                      ATTR       °   ˜                     ˜     com.apple.quarantine q/0081;6814a024;Chrome; 
+----- results :: MOT testing data results (2024)/test_result_202411.csv
+test_id,vehicle_id,test_date,test_class_id,test_type,test_result,test_mileage,postcode_area,make,model,colour,fuel_type,cylinder_capacity,first_use_date,completed_date
+859267399,343903458,2024-11-20,4,NT,P,178402.0,NN,MERCEDES-BENZ,CLS,BLACK,DI,2987,2006-12-14,2024-11-20T12:43:35.000Z
+859267399,343903458,2024-11-20,4,NT,P,178402.0,NN,MERCEDES-BENZ,CLS,BLACK,DI,2987,2006-12-14,2024-11-20T12:43:35.000Z
+1449774997,292606664,2024-11-12,4,NT,F,89481.0,IV,FORD,FOCUS,RED,PE,1596,2011-10-31,2024-11-12T17:07:10.000Z
+1449774997,292606664,2024-11-12,4,NT,F,89481.0,IV,FORD,FOCUS,RED,PE,1596,2011-10-31,2024-11-12T17:07:10.000Z
+666371629,292606664,2024-11-25,4,RT,P,89483.0,IV,FORD,FOCUS,RED,PE,1596,2011-10-31,2024-11-25T15:32:12.000Z
+666371629,292606664,2024-11-25,4,RT,P,89483.0,IV,FORD,FOCUS,RED,PE,1596,2011-10-31,2024-11-25T15:32:12.000Z
+38477623,1301467130,2024-11-13,4,RT,P,101086.0,G,FORD,FIESTA,BLUE,DI,1399,2009-11-16,2024-11-13T15:40:49.000Z
+38477623,1301467130,2024-11-13,4,RT,P,101086.0,G,FORD,FIESTA,BLUE,DI,1399,2009-12-31,2024-11-13T15:40:49.000Z
+831195439,1301467130,2024-11-13,4,NT,F,101085.0,G,FORD,FIESTA,BLUE,DI,1399,2009-11-16,2024-11-13T09:08:17.000Z
+831195439,1301467130,2024-11-13
+----- results :: __MACOSX/MOT testing data results (2024)/._test_result_202411.csv
+    Mac OS X            	   2   ~      °                                      ATTR       °   ˜                     ˜     com.apple.quarantine q/0081;6814a024;Chrome; 
+----- results :: MOT testing data results (2024)/test_result_202401.csv
+test_id,vehicle_id,test_date,test_class_id,test_type,test_result,test_mileage,postcode_area,make,model,colour,fuel_type,cylinder_capacity,first_use_date,completed_date
+886090729,1182957512,2024-01-02,4,NT,P,71614.0,OX,PORSCHE,911,RED,PE,3824,2010-09-01,2024-01-02T10:19:28.000Z
+886090729,1182957512,2024-01-02,4,NT,P,71614.0,OX,PORSCHE,911,RED,PE,3824,2010-09-01,2024-01-02T10:19:28.000Z
+886090729,1182957512,2024-01-02,4,NT,P,71614.0,OX,PORSCHE,911,RED,PE,3824,2010-09-01,2024-01-02T10:19:28.000Z
+886090729,1182957512,2024-01-02,4,NT,P,71614.0,OX,PORSCHE,911,RED,PE,3824,2010-09-01,2024-01-02T10:19:28.000Z
+886090729,1182957512,2024-01-02,4,NT,P,71614.0,OX,PORSCHE,911,RED,PE,3824,2010-09-01,2024-01-02T10:19:28.000Z
+886090729,1182957512,2024-01-02,4,NT,P,71614.0,OX,PORSCHE,911,RED,PE,3824,2010-09-01,2024-01-02T10:19:28.000Z
+886090729,1182957512,2024-01-02,4,NT,P,71614.0,OX,PORSCHE,911,RED,PE,3824,2010-09-01,2024-01-02T10:19:28.000Z
+886090729,1182957512,2024-01-02,4,NT,P,71614.0,OX,PORSCHE,911,RED,PE,3824,2010-09-01,2024-01-02T10:19:28.000Z
+886090729,1182957512,2024-01-02,4,NT,P,71614.0,OX,PORSCHE,911,RED,PE,3824,2010-09-01,2024-01-02T10:19:28.000Z
+886090729,1182957512,2024-01-02,4,NT,P,716
+----- results :: __MACOSX/MOT testing data results (2024)/._test_result_202401.csv
+    Mac OS X            	   2   ¶      è                                      ATTR       è   À   (                  À     com.apple.lastuseddate#PS       Ð     com.apple.quarantine ¡h    áñ&    q/0083;6814a024;Chrome; 
+----- results :: MOT testing data results (2024)/test_result_202402.csv
+test_id,vehicle_id,test_date,test_class_id,test_type,test_result,test_mileage,postcode_area,make,model,colour,fuel_type,cylinder_capacity,first_use_date,completed_date
+187401169,554897472,2024-02-22,4,NT,P,160426.0,TR,BMW,118,BLUE,DI,1995,2004-12-23,2024-02-22T11:01:06.000Z
+1109142667,1381110846,2024-02-29,4,NT,P,161204.0,PR,VOLKSWAGEN,GOLF,BLACK,DI,1896,2007-07-30,2024-02-29T18:41:50.000Z
+1109142667,1381110846,2024-02-29,4,NT,P,161204.0,PR,VOLKSWAGEN,GOLF,BLACK,DI,1896,2007-07-30,2024-02-29T18:41:50.000Z
+836892391,1177686378,2024-02-13,4,NT,F,163342.0,LS,FORD,FOCUS,GREY,PE,1596,2008-05-19,2024-02-13T16:21:32.000Z
+836892391,1177686378,2024-02-13,4,NT,F,163342.0,LS,FORD,FOCUS,GREY,PE,1596,2008-05-19,2024-02-13T16:21:32.000Z
+1783341351,1177686378,2024-02-20,4,RT,P,163415.0,LS,FORD,FOCUS,GREY,PE,1596,2008-05-19,2024-02-20T11:23:21.000Z
+1783341351,1177686378,2024-02-20,4,RT,P,163415.0,LS,FORD,FOCUS,GREY,PE,1596,2008-05-19,2024-02-20T11:23:21.000Z
+549382557,351043562,2024-02-15,4,NT,F,168070.0,SY,VOLVO,V70,BLACK,DI,2401,2008-06-30,2024-02-15T09:09:37.000Z
+71734401,351043562,2024-02-15,4,RT,P,168083.0,SY,VOLVO,V70,BLACK,DI,2401,2008-06-30,2024-02-15T10:47:10.000Z
+1653583437,1286663300,20
+----- results :: __MACOSX/MOT testing data results (2024)/._test_result_202402.csv
+    Mac OS X            	   2   ~      °                                      ATTR       °   ˜                     ˜     com.apple.quarantine q/0081;6814a024;Chrome; 
+----- results :: MOT testing data results (2024)/test_result_202403.csv
+test_id,vehicle_id,test_date,test_class_id,test_type,test_result,test_mileage,postcode_area,make,model,colour,fuel_type,cylinder_capacity,first_use_date,completed_date
+399702461,944712908,2024-03-12,4,NT,P,110797.0,TR,MERCEDES-BENZ,CLS,GREY,DI,2987,2008-03-26,2024-03-12T09:51:17.000Z
+1760398887,1496369806,2024-03-01,4,NT,P,90884.0,EX,BMW,118,GREEN,DI,1995,2008-03-01,2024-03-01T17:15:46.000Z
+1847902297,1396408560,2024-03-26,4,NT,P,110455.0,CO,VOLKSWAGEN,GOLF,GREY,DI,1896,2007-07-09,2024-03-26T12:09:04.000Z
+123181011,781787348,2024-03-23,4,NT,P,88825.0,WA,FORD,FOCUS,BLUE,PE,1596,2008-03-10,2024-03-23T13:38:37.000Z
+123181011,781787348,2024-03-23,4,NT,P,88825.0,WA,FORD,FOCUS,BLUE,PE,1596,2008-03-10,2024-03-23T13:38:37.000Z
+1223926219,1263468712,2024-03-11,4,NT,P,98430.0,TD,VOLKSWAGEN,GOLF,GREY,DI,1896,2008-12-23,2024-03-11T09:49:10.000Z
+1632956533,128096672,2024-03-13,4,NT,P,63909.0,BN,VOLKSWAGEN,GOLF,SILVER,DI,1896,2007-04-02,2024-03-13T09:28:59.000Z
+873677911,1347693384,2024-03-13,4,NT,P,165047.0,HP,VOLKSWAGEN,GOLF,SILVER,DI,1896,2002-09-20,2024-03-13T19:17:21.000Z
+873677911,1347693384,2024-03-13,4,NT,P,165047.0,HP,VOLKSWAGEN,GOLF,SILVER,DI,1896,2002-09-20,2024-03-13T19:17:21.000Z
+87
+----- results :: __MACOSX/MOT testing data results (2024)/._test_result_202403.csv
+    Mac OS X            	   2   ~      °                                      ATTR       °   ˜                     ˜     com.apple.quarantine q/0081;6814a024;Chrome; 
+----- items :: MOT Testing data failure item (2024)/test_item_202401.csv
+test_id,rfr_id,rfr_type_code,mot_test_rfr_location_type_id,dangerous_mark,completed_date
+1479190053,31361,A,9,,2024-01-01T11:59:33.000Z
+1479190053,30335,A,7,,2024-01-01T11:59:33.000Z
+1479190053,32017,P,25,,2024-01-01T11:59:33.000Z
+1479190053,30202,A,1,,2024-01-01T11:59:33.000Z
+1479190053,30335,A,9,,2024-01-01T11:59:33.000Z
+1479190053,31325,M,25,,2024-01-01T11:59:33.000Z
+1479190053,31401,M,77,,2024-01-01T11:59:33.000Z
+1858547585,30329,A,7,,2024-01-01T12:38:14.000Z
+1858547585,30333,A,7,,2024-01-01T12:38:14.000Z
+1858547585,31226,A,9,,2024-01-01T12:38:14.000Z
+1858547585,32037,P,7,D,2024-01-01T12:38:14.000Z
+1858547585,31531,A,9,,2024-01-01T12:38:14.000Z
+1858547585,32115,A,13,,2024-01-01T12:38:14.000Z
+1176171809,31486,A,7,,2024-01-01T12:12:14.000Z
+1176171809,31493,A,7,,2024-01-01T12:12:14.000Z
+1176171809,31322,A,7,,2024-01-01T12:12:14.000Z
+1176171809,30861,F,3,,2024-01-01T12:12:14.000Z
+1176171809,31493,A,9,,2024-01-01T12:12:14.000Z
+1176171809,30861,F,5,,2024-01-01T12:12:14.000Z
+1176171809,10004,A,1,,2024-01-01T12:12:14.000Z
+1176171809,31493,F,39,,2024-01-01T12:12:14.000Z
+1176171809,31493,F,49,,2024-01-01T12:12:14.000Z
+1176171809,30305,A,7,,2024-01-01T12:12:14.000Z
+1176171809,31779,A,7,,2
+----- items :: __MACOSX/MOT Testing data failure item (2024)/._test_item_202401.csv
+    Mac OS X            	   2   ~      °                                      ATTR       °   ˜                     ˜     com.apple.quarantine q/0081;67e2801a;Chrome; 
+----- items :: MOT Testing data failure item (2024)/test_item_202403.csv
+test_id,rfr_id,rfr_type_code,mot_test_rfr_location_type_id,dangerous_mark,completed_date
+106498251,40289,F,229,,2024-03-01T14:22:33.000Z
+256282069,31292,A,27,,2024-03-01T12:32:57.000Z
+256282069,32037,A,13,,2024-03-01T12:32:57.000Z
+256282069,31194,A,27,,2024-03-01T12:32:57.000Z
+256282069,32017,F,27,,2024-03-01T12:32:57.000Z
+256282069,32037,A,17,,2024-03-01T12:32:57.000Z
+256282069,31885,F,1,,2024-03-01T12:32:57.000Z
+256282069,31604,M,57,,2024-03-01T12:32:57.000Z
+256282069,32040,M,17,,2024-03-01T12:32:57.000Z
+538092239,31226,A,13,,2024-03-01T07:35:29.000Z
+538092239,30870,F,3,,2024-03-01T07:35:29.000Z
+538092239,32037,A,25,,2024-03-01T07:35:29.000Z
+538092239,32037,A,17,,2024-03-01T07:35:29.000Z
+538092239,32037,A,27,,2024-03-01T07:35:29.000Z
+538092239,30870,F,5,,2024-03-01T07:35:29.000Z
+538092239,31226,A,17,,2024-03-01T07:35:29.000Z
+538092239,31485,F,133,,2024-03-01T07:35:29.000Z
+538092239,32037,A,13,,2024-03-01T07:35:29.000Z
+538092239,31485,F,19,,2024-03-01T07:35:29.000Z
+1565038461,30477,F,7,,2024-03-01T03:20:19.000Z
+1565038461,30329,A,25,,2024-03-01T03:20:19.000Z
+1565038461,30335,A,27,,2024-03-01T03:20:19.000Z
+1565038461,30329,A,27,,2024-03-01T03:20:19.000Z
+1565038461,30335,A,25,,2024-
+----- items :: __MACOSX/MOT Testing data failure item (2024)/._test_item_202403.csv
+    Mac OS X            	   2   ~      °                                      ATTR       °   ˜                     ˜     com.apple.quarantine q/0081;67e2801a;Chrome; 
+----- items :: MOT Testing data failure item (2024)/test_item_202402.csv
+test_id,rfr_id,rfr_type_code,mot_test_rfr_location_type_id,dangerous_mark,completed_date
+995352887,32066,F,7,,2024-02-01T13:06:38.000Z
+995352887,32127,F,87,,2024-02-01T13:06:38.000Z
+995352887,31194,A,13,,2024-02-01T13:06:38.000Z
+995352887,30823,M,7,,2024-02-01T13:06:38.000Z
+995352887,31194,A,81,,2024-02-01T13:06:38.000Z
+995352887,30305,A,17,,2024-02-01T13:06:38.000Z
+995352887,31186,F,13,,2024-02-01T13:06:38.000Z
+995352887,32127,F,133,,2024-02-01T13:06:38.000Z
+995352887,31457,F,33,,2024-02-01T13:06:38.000Z
+995352887,32066,F,7,,2024-02-01T13:06:38.000Z
+995352887,32127,F,87,,2024-02-01T13:06:38.000Z
+995352887,31194,A,13,,2024-02-01T13:06:38.000Z
+995352887,30823,M,7,,2024-02-01T13:06:38.000Z
+995352887,31194,A,81,,2024-02-01T13:06:38.000Z
+995352887,30305,A,17,,2024-02-01T13:06:38.000Z
+995352887,31186,F,13,,2024-02-01T13:06:38.000Z
+995352887,32127,F,133,,2024-02-01T13:06:38.000Z
+995352887,31457,F,33,,2024-02-01T13:06:38.000Z
+995352887,32066,F,7,,2024-02-01T13:06:38.000Z
+995352887,32127,F,87,,2024-02-01T13:06:38.000Z
+995352887,31194,A,13,,2024-02-01T13:06:38.000Z
+995352887,30823,M,7,,2024-02-01T13:06:38.000Z
+995352887,31194,A,81,,2024-02-01T13:06:38.000Z
+995352887,30305,A,17,,2024-02-01T1
+----- items :: __MACOSX/MOT Testing data failure item (2024)/._test_item_202402.csv
+    Mac OS X            	   2   ~      °                                      ATTR       °   ˜                     ˜     com.apple.quarantine q/0081;67e2801a;Chrome; 
+----- items :: MOT Testing data failure item (2024)/test_item_202412.csv
+test_id,rfr_id,rfr_type_code,mot_test_rfr_location_type_id,dangerous_mark,completed_date
+957532255,10003,A,17,,2024-12-02T09:09:42.000Z
+159247021,30012,F,1,,2024-12-01T08:44:45.000Z
+159247021,32036,A,17,,2024-12-01T08:44:45.000Z
+159247021,30006,F,1,,2024-12-01T08:44:45.000Z
+116598535,31002,A,17,,2024-12-01T08:29:37.000Z
+116598535,31084,M,13,,2024-12-01T08:29:37.000Z
+116598535,30202,A,9,,2024-12-01T08:29:37.000Z
+116598535,31002,A,13,,2024-12-01T08:29:37.000Z
+1775410647,30694,A,1,,2024-12-01T08:35:41.000Z
+1775410647,31156,A,13,,2024-12-01T08:35:41.000Z
+1775410647,31455,M,33,,2024-12-01T08:35:41.000Z
+1775410647,31156,A,17,,2024-12-01T08:35:41.000Z
+1775410647,32037,A,87,,2024-12-01T08:35:41.000Z
+581253039,30878,A,25,,2024-12-01T08:57:27.000Z
+581253039,30878,A,27,,2024-12-01T08:57:27.000Z
+581253039,31084,M,13,,2024-12-01T08:57:27.000Z
+581253039,31086,P,17,,2024-12-01T08:57:27.000Z
+581253039,30202,A,7,,2024-12-01T08:57:27.000Z
+581253039,30202,A,9,,2024-12-01T08:57:27.000Z
+790016627,30823,M,231,,2024-12-01T09:53:04.000Z
+790016627,31515,A,121,,2024-12-01T09:53:04.000Z
+790016627,30823,M,231,,2024-12-01T09:53:04.000Z
+790016627,31515,A,121,,2024-12-01T09:53:04.000Z
+145810495,30335,A,7,,2024-1
+----- items :: __MACOSX/MOT Testing data failure item (2024)/._test_item_202412.csv
+    Mac OS X            	   2   ~      °                                      ATTR       °   ˜                     ˜     com.apple.quarantine q/0081;67e2801a;Chrome; 
+----- items :: MOT Testing data failure item (2024)/test_item_202406.csv
+test_id,rfr_id,rfr_type_code,mot_test_rfr_location_type_id,dangerous_mark,completed_date
+1275219767,30861,P,1,,2024-06-01T05:18:26.000Z
+1275219767,31534,A,9,,2024-06-01T05:18:26.000Z
+1275219767,31194,A,27,,2024-06-01T05:18:26.000Z
+1057498495,30823,M,1,,2024-06-01T05:45:22.000Z
+1057498495,31226,A,17,,2024-06-01T05:45:22.000Z
+1778043915,30333,A,17,,2024-06-01T05:58:04.000Z
+1778043915,30333,A,13,,2024-06-01T05:58:04.000Z
+1778043915,30329,A,17,,2024-06-01T05:58:04.000Z
+1778043915,30333,A,17,,2024-06-01T05:58:04.000Z
+1778043915,30333,A,13,,2024-06-01T05:58:04.000Z
+1778043915,30329,A,17,,2024-06-01T05:58:04.000Z
+1778043915,30333,A,17,,2024-06-01T05:58:04.000Z
+1778043915,30333,A,13,,2024-06-01T05:58:04.000Z
+1778043915,30329,A,17,,2024-06-01T05:58:04.000Z
+1778043915,30333,A,17,,2024-06-01T05:58:04.000Z
+1778043915,30333,A,13,,2024-06-01T05:58:04.000Z
+1778043915,30329,A,17,,2024-06-01T05:58:04.000Z
+1778043915,30333,A,17,,2024-06-01T05:58:04.000Z
+1778043915,30333,A,13,,2024-06-01T05:58:04.000Z
+1778043915,30329,A,17,,2024-06-01T05:58:04.000Z
+1778043915,30333,A,17,,2024-06-01T05:58:04.000Z
+1778043915,30333,A,13,,2024-06-01T05:58:04.000Z
+1778043915,30329,A,17,,2024-06-01T05:58:04.000Z
+1778043915
+----- items :: __MACOSX/MOT Testing data failure item (2024)/._test_item_202406.csv
+    Mac OS X            	   2   ~      °                                      ATTR       °   ˜                     ˜     com.apple.quarantine q/0081;67e2801a;Chrome; 
+----- items :: MOT Testing data failure item (2024)/test_item_202407.csv
+test_id,rfr_id,rfr_type_code,mot_test_rfr_location_type_id,dangerous_mark,completed_date
+1564721649,32041,F,27,,2024-07-01T05:05:59.000Z
+1564721649,30329,A,7,,2024-07-01T05:05:59.000Z
+1564721649,30994,F,25,,2024-07-01T05:05:59.000Z
+1564721649,10019,A,1,,2024-07-01T05:05:59.000Z
+1564721649,31321,F,27,,2024-07-01T05:05:59.000Z
+1564721649,31086,F,1,,2024-07-01T05:05:59.000Z
+1564721649,30335,A,7,,2024-07-01T05:05:59.000Z
+1180885275,30329,A,17,,2024-07-01T05:21:31.000Z
+1180885275,30861,F,5,,2024-07-01T05:21:31.000Z
+1180885275,32130,F,25,,2024-07-01T05:21:31.000Z
+1180885275,32115,A,17,,2024-07-01T05:21:31.000Z
+1180885275,31194,A,27,,2024-07-01T05:21:31.000Z
+792570059,31226,A,9,,2024-07-01T05:48:27.000Z
+792570059,32033,P,17,,2024-07-01T05:48:27.000Z
+792570059,30333,A,7,,2024-07-01T05:48:27.000Z
+792570059,32022,P,5,,2024-07-01T05:48:27.000Z
+366085199,31194,A,27,,2024-07-01T05:40:10.000Z
+366085199,31606,F,23,,2024-07-01T05:40:10.000Z
+366085199,32017,F,5,,2024-07-01T05:40:10.000Z
+366085199,31606,F,21,,2024-07-01T05:40:10.000Z
+366085199,30335,A,7,,2024-07-01T05:40:10.000Z
+366085199,32017,F,3,,2024-07-01T05:40:10.000Z
+366085199,30823,M,1,,2024-07-01T05:40:10.000Z
+366085199,31227,F,25,,2024-07-
+----- items :: __MACOSX/MOT Testing data failure item (2024)/._test_item_202407.csv
+    Mac OS X            	   2   ~      °                                      ATTR       °   ˜                     ˜     com.apple.quarantine q/0081;67e2801a;Chrome; 
+----- items :: MOT Testing data failure item (2024)/test_item_202405.csv
+test_id,rfr_id,rfr_type_code,mot_test_rfr_location_type_id,dangerous_mark,completed_date
+845863497,31156,A,25,,2024-05-01T08:10:33.000Z
+845863497,10004,A,1,,2024-05-01T08:10:33.000Z
+586289635,31322,A,25,,2024-05-01T02:18:48.000Z
+1861265373,31194,F,27,D,2024-05-01T03:41:15.000Z
+1861265373,31194,F,25,D,2024-05-01T03:41:15.000Z
+1861265373,32037,A,9,,2024-05-01T03:41:15.000Z
+1392132027,31186,F,13,,2024-05-01T04:20:53.000Z
+1392132027,31186,F,25,,2024-05-01T04:20:53.000Z
+1558247129,30898,P,5,,2024-05-01T05:08:51.000Z
+364089521,32115,A,13,,2024-05-01T05:26:09.000Z
+364089521,31084,M,1,,2024-05-01T05:26:09.000Z
+364089521,32037,A,13,,2024-05-01T05:26:09.000Z
+1122804585,30255,F,1,,2024-05-01T05:53:02.000Z
+1122804585,30499,F,17,,2024-05-01T05:53:02.000Z
+1122804585,30012,F,1,,2024-05-01T05:53:02.000Z
+227186379,32037,A,17,,2024-05-01T06:06:44.000Z
+227186379,32037,A,13,,2024-05-01T06:06:44.000Z
+227186379,31194,A,25,,2024-05-01T06:06:44.000Z
+227186379,31194,A,27,,2024-05-01T06:06:44.000Z
+13943949,31194,A,27,,2024-05-01T05:54:50.000Z
+13943949,31194,A,25,,2024-05-01T05:54:50.000Z
+350652995,31226,A,17,,2024-05-01T05:31:28.000Z
+350652995,31940,A,1,,2024-05-01T05:31:28.000Z
+350652995,31158,A,27,,2024-0
+----- items :: __MACOSX/MOT Testing data failure item (2024)/._test_item_202405.csv
+    Mac OS X            	   2   ~      °                                      ATTR       °   ˜                     ˜     com.apple.quarantine q/0081;67e2801a;Chrome; 
+----- items :: MOT Testing data failure item (2024)/test_item_202411.csv
+test_id,rfr_id,rfr_type_code,mot_test_rfr_location_type_id,dangerous_mark,completed_date
+305526611,30333,F,25,,2024-11-01T08:39:34.000Z
+305526611,30333,F,27,,2024-11-01T08:39:34.000Z
+305526611,30478,A,17,,2024-11-01T08:39:34.000Z
+553454713,32041,P,17,,2024-11-01T00:42:42.000Z
+1397466749,31194,A,27,,2024-11-01T05:16:08.000Z
+970981889,31043,P,1,,2024-11-01T05:34:08.000Z
+284127271,30216,P,1,,2024-11-01T06:18:28.000Z
+1426678709,30845,F,25,,2024-11-01T06:58:32.000Z
+1426678709,31885,F,1,,2024-11-01T06:58:32.000Z
+1213436279,31195,A,25,,2024-11-01T07:02:43.000Z
+1213436279,31195,A,27,,2024-11-01T07:02:43.000Z
+1213436279,31321,A,27,,2024-11-01T07:02:43.000Z
+1550145325,31274,A,7,,2024-11-01T07:03:38.000Z
+1550145325,31434,A,9,,2024-11-01T07:03:38.000Z
+1550145325,31407,A,7,,2024-11-01T07:03:38.000Z
+1550145325,30012,F,1,,2024-11-01T07:03:38.000Z
+1550145325,10019,A,25,,2024-11-01T07:03:38.000Z
+1550145325,30335,A,7,,2024-11-01T07:03:38.000Z
+14799829,31189,F,25,D,2024-11-01T07:18:32.000Z
+14799829,31194,A,27,,2024-11-01T07:18:32.000Z
+14799829,31084,M,1,,2024-11-01T07:18:32.000Z
+14799829,30865,F,27,,2024-11-01T07:18:32.000Z
+1545666483,31604,M,17,,2024-11-01T07:11:34.000Z
+1545666483,30329,A,1,,2024-11
+----- items :: __MACOSX/MOT Testing data failure item (2024)/._test_item_202411.csv
+    Mac OS X            	   2   ~      °                                      ATTR       °   ˜                     ˜     com.apple.quarantine q/0081;67e2801a;Chrome; 
+----- items :: MOT Testing data failure item (2024)/test_item_202410.csv
+test_id,rfr_id,rfr_type_code,mot_test_rfr_location_type_id,dangerous_mark,completed_date
+584483431,31533,A,9,,2024-10-04T08:51:09.000Z
+584483431,31194,A,25,,2024-10-04T08:51:09.000Z
+584483431,31533,A,9,,2024-10-04T08:51:09.000Z
+584483431,31194,A,25,,2024-10-04T08:51:09.000Z
+584483431,31533,A,9,,2024-10-04T08:51:09.000Z
+584483431,31194,A,25,,2024-10-04T08:51:09.000Z
+584483431,31533,A,9,,2024-10-04T08:51:09.000Z
+584483431,31194,A,25,,2024-10-04T08:51:09.000Z
+584483431,31533,A,9,,2024-10-04T08:51:09.000Z
+584483431,31194,A,25,,2024-10-04T08:51:09.000Z
+584483431,31533,A,9,,2024-10-04T08:51:09.000Z
+584483431,31194,A,25,,2024-10-04T08:51:09.000Z
+202985965,30858,F,25,,2024-10-01T07:34:41.000Z
+202985965,31194,F,13,D,2024-10-01T07:34:41.000Z
+202985965,32130,F,25,,2024-10-01T07:34:41.000Z
+202985965,32037,A,17,,2024-10-01T07:34:41.000Z
+202985965,30865,F,25,,2024-10-01T07:34:41.000Z
+202985965,31226,A,9,,2024-10-01T07:34:41.000Z
+202985965,30621,M,27,,2024-10-01T07:34:41.000Z
+1529965821,32049,F,13,,2024-10-01T02:20:14.000Z
+1529965821,30380,A,1,,2024-10-01T02:20:14.000Z
+1529965821,32049,F,17,,2024-10-01T02:20:14.000Z
+1529965821,31321,F,27,,2024-10-01T02:20:14.000Z
+1529965821,32049,F,25,,2024-10-01
+----- items :: __MACOSX/MOT Testing data failure item (2024)/._test_item_202410.csv
+    Mac OS X            	   2   ~      °                                      ATTR       °   ˜                     ˜     com.apple.quarantine q/0081;67e2801a;Chrome; 
+----- items :: MOT Testing data failure item (2024)/test_item_202404.csv
+test_id,rfr_id,rfr_type_code,mot_test_rfr_location_type_id,dangerous_mark,completed_date
+590633923,31566,A,27,,2024-04-01T07:04:40.000Z
+590633923,31566,A,27,,2024-04-01T07:04:40.000Z
+1140585399,31604,M,25,,2024-04-01T07:01:37.000Z
+1140585399,31321,A,7,,2024-04-01T07:01:37.000Z
+1140585399,30335,A,7,,2024-04-01T07:01:37.000Z
+1647888389,31789,A,27,,2024-04-01T07:11:34.000Z
+1647888389,30012,F,1,,2024-04-01T07:11:34.000Z
+1647888389,30518,F,13,,2024-04-01T07:11:34.000Z
+1647888389,32115,F,17,,2024-04-01T07:11:34.000Z
+965512613,30305,A,27,,2024-04-01T07:16:50.000Z
+965512613,30329,F,9,D,2024-04-01T07:16:50.000Z
+965512613,30478,F,17,,2024-04-01T07:16:50.000Z
+794918669,31604,M,25,,2024-04-01T07:19:08.000Z
+794918669,31146,A,9,,2024-04-01T07:19:08.000Z
+794918669,31534,F,1,,2024-04-01T07:19:08.000Z
+794918669,31321,F,27,,2024-04-01T07:19:08.000Z
+1814003491,31942,A,1,,2024-04-01T07:28:55.000Z
+1814003491,31016,F,3,,2024-04-01T07:28:55.000Z
+1814003491,31321,A,25,,2024-04-01T07:28:55.000Z
+1814003491,31084,M,3,,2024-04-01T07:28:55.000Z
+1814003491,32037,A,17,,2024-04-01T07:28:55.000Z
+1814003491,31327,F,27,,2024-04-01T07:28:55.000Z
+1814003491,30202,A,7,,2024-04-01T07:28:55.000Z
+1814003491,31327,F,25,,20
+----- items :: __MACOSX/MOT Testing data failure item (2024)/._test_item_202404.csv
+    Mac OS X            	   2   ~      °                                      ATTR       °   ˜                     ˜     com.apple.quarantine q/0081;67e2801a;Chrome; 
+----- items :: MOT Testing data failure item (2024)/test_item_202409.csv
+test_id,rfr_id,rfr_type_code,mot_test_rfr_location_type_id,dangerous_mark,completed_date
+1521011005,30856,M,7,,2024-09-01T06:05:38.000Z
+1094526145,31485,A,1,,2024-09-01T06:26:51.000Z
+1900368537,31194,A,1,,2024-09-01T07:19:47.000Z
+151780611,31322,A,1,,2024-09-01T08:18:58.000Z
+1767944237,31604,M,69,,2024-09-01T08:00:25.000Z
+1767944237,32037,A,13,,2024-09-01T08:00:25.000Z
+1767944237,32115,A,13,,2024-09-01T08:00:25.000Z
+1170865433,31321,F,33,,2024-09-01T08:10:23.000Z
+1170865433,31084,M,3,,2024-09-01T08:10:23.000Z
+1170865433,30536,F,1,,2024-09-01T08:10:23.000Z
+1170865433,31158,A,25,,2024-09-01T08:10:23.000Z
+1170865433,31321,A,31,,2024-09-01T08:10:23.000Z
+1085568461,30621,M,125,,2024-09-01T08:10:54.000Z
+1085568461,30335,A,125,,2024-09-01T08:10:54.000Z
+14877469,30012,F,1,,2024-09-01T08:40:25.000Z
+14877469,31194,A,27,,2024-09-01T08:40:25.000Z
+14877469,30499,F,3,,2024-09-01T08:40:25.000Z
+14877469,31194,A,133,,2024-09-01T08:40:25.000Z
+1972228983,30861,P,1,,2024-09-01T08:41:30.000Z
+522180459,31534,A,9,,2024-09-01T08:54:26.000Z
+1328022851,30305,A,25,,2024-09-01T09:15:54.000Z
+1328022851,31523,A,9,,2024-09-01T09:15:54.000Z
+1328022851,31604,M,121,,2024-09-01T09:15:54.000Z
+1328022851,30305,A,27,,2
+----- items :: __MACOSX/MOT Testing data failure item (2024)/._test_item_202409.csv
+    Mac OS X            	   2   ~      °                                      ATTR       °   ˜                     ˜     com.apple.quarantine q/0081;67e2801a;Chrome; 
+----- items :: MOT Testing data failure item (2024)/test_item_202408.csv
+test_id,rfr_id,rfr_type_code,mot_test_rfr_location_type_id,dangerous_mark,completed_date
+622563783,40663,A,1,,2024-08-01T09:43:24.000Z
+622563783,40428,F,9,D,2024-08-01T09:43:24.000Z
+622563783,40428,A,7,,2024-08-01T09:43:24.000Z
+26228241,31226,A,9,,2024-08-01T06:17:12.000Z
+26228241,30335,A,7,,2024-08-01T06:17:12.000Z
+26228241,31195,A,1,,2024-08-01T06:17:12.000Z
+26228241,31940,A,7,,2024-08-01T06:17:12.000Z
+26228241,31226,A,7,,2024-08-01T06:17:12.000Z
+26228241,30335,A,9,,2024-08-01T06:17:12.000Z
+312723935,30622,F,25,,2024-08-01T00:14:55.000Z
+312723935,31452,F,49,,2024-08-01T00:14:55.000Z
+312723935,30622,F,27,,2024-08-01T00:14:55.000Z
+312723935,30622,F,25,,2024-08-01T00:14:55.000Z
+312723935,31452,F,49,,2024-08-01T00:14:55.000Z
+312723935,30622,F,27,,2024-08-01T00:14:55.000Z
+606784495,30858,F,1,,2024-08-01T03:44:06.000Z
+602305653,30861,F,1,,2024-08-01T05:14:26.000Z
+602305653,32115,A,13,,2024-08-01T05:14:26.000Z
+602305653,31327,F,25,,2024-08-01T05:14:26.000Z
+602305653,30616,A,5,,2024-08-01T05:14:26.000Z
+602305653,31321,A,25,,2024-08-01T05:14:26.000Z
+431711709,30479,A,1,,2024-08-01T05:23:06.000Z
+431711709,31194,A,7,,2024-08-01T05:23:06.000Z
+431711709,30477,A,7,,2024-08-01T05:23:06.000Z
+149
+----- items :: __MACOSX/MOT Testing data failure item (2024)/._test_item_202408.csv
+    Mac OS X            	   2   ~      °                                      ATTR       °   ˜                     ˜     com.apple.quarantine q/0081;67e2801a;Chrome; 
+results lines: 66857547
+items lines:   109170024
+/dev/root       145G   60G   85G  42% /
+finished: Thu Dec 17 11:52:45 UTC 2026
