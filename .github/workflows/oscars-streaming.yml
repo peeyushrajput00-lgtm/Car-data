@@ -1,0 +1,40 @@
+name: oscars-streaming
+
+# Checks where every Best Picture winner can be streamed in the US (TMDB / JustWatch data)
+# and saves the result in data/oscars/. Runs monthly, on changes, or by hand.
+on:
+  push:
+    paths:
+      - 'pipeline/oscars/**'
+      - '.github/workflows/oscars-streaming.yml'
+  schedule:
+    - cron: '17 3 2 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check streaming availability
+        shell: bash {0}
+        env:
+          TMDB_KEY: ${{ secrets.TMDB_KEY }}
+        run: |
+          mkdir -p data/oscars
+          python3 pipeline/oscars/build_streaming.py > data/oscars/run_log.txt 2>&1
+          echo "exit=$?" >> data/oscars/run_log.txt
+          tail -5 data/oscars/run_log.txt
+      - name: Save results to the repository
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/oscars
+          git commit -m "Update Best Picture streaming availability" || echo "nothing to commit"
+          git pull --rebase
+          git push
