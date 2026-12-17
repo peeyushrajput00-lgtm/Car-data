@@ -1,5 +1,5 @@
-started: Thu Dec 17 12:19:30 UTC 2026
-/dev/root       145G   58G   87G  40% /
+started: Thu Dec 17 15:21:45 UTC 2026
+/dev/root       145G   59G   86G  41% /
 caution: excluded filename not matched:  __MACOSX/*
 unzip lookup exit=0
 caution: excluded filename not matched:  __MACOSX/*
@@ -8,7 +8,7 @@ caution: excluded filename not matched:  __MACOSX/*
 unzip items_2023 exit=0
 unzip results_2024 exit=0
 unzip items_2024 exit=0
-downloads done: Thu Dec 17 12:23:37 UTC 2026
+downloads done: Thu Dec 17 15:24:51 UTC 2026
 1978006426 /home/runner/work/_temp/mot/items_2023/test_item.csv
 492780497 /home/runner/work/_temp/mot/items_2024/MOT Testing data failure item (2024)/test_item_202401.csv
 452237243 /home/runner/work/_temp/mot/items_2024/MOT Testing data failure item (2024)/test_item_202402.csv
@@ -76,34 +76,34 @@ test_id|rfr_id|rfr_type_code|location_id|dangerous_mark
 1935999177|31397|A|25|
 1935999177|10019|A|25|
 1935999177|31194|A|57|
-/dev/root       145G   75G   70G  52% /
+/dev/root       145G   76G   69G  53% /
 [      0s] years found: [2023, 2024]
 [      0s] 2023 result files: 1 item files: 1
 [     42s] 2023 class 4 result rows: 39834324 unique tests: 39834324
 [     69s] 2023 distinct defect rows so far: 67654776
-[     69s] 2024 result files: 12 item files: 12
-[    125s] 2024 class 4 result rows: 63127836 unique tests: 40181109
-[    151s] 2024 distinct defect rows so far: 137652628
-[    151s] defect codes: (4432, 28)
-[    151s] categories: ['Suspension', 'Brakes', 'Steering', 'Lamps, reflectors and electrical equipment', 'Lamps, Reflectors and Electrical Equipment', 'Body, chassis, structure', 'Motor tricycles and quadricycles', 'Noise, emissions and leaks', 'Body, Structure and General Items', 'Seat Belts and Supplementary Restraint Systems', 'Exhaust, Fuel and Emissions', 'Tyres', 'Visibility', 'Road Wheels', 'Towbars', 'Registration Plates and VIN', "Driver's View of the Road", 'Buses and coaches supplementary tests', 'Seat belts and supplementary restraint systems', 'Seat belt installation check', 'Non-component advisories', 'Driving Controls and Speed Limiters', 'Speedometer and speed limiter', 'Identification of the vehicle', 'Items Not Tested']
-[    152s] defect codes used but missing from lookup: 28
-[    152s] defect type codes: [('A', 86365386), ('F', 34757351), ('M', 11550429), ('P', 4979462)]
-[    181s] models kept: (844, 31229181) of 33086697 normal tests in 2024
-[    194s] wrote model_year.csv 14387 rows 1069274 bytes
-[    205s] wrote model_fuel.csv 2645 rows 205625 bytes
-[    212s] wrote benchmark_age.csv 129 rows 8694 bytes
-[    233s] wrote fail_category.csv 66276 rows 2928294 bytes
-[    236s] wrote benchmark_category.csv 902 rows 28173 bytes
-[    251s] wrote defects_model.csv 60067 rows 6695988 bytes
-[    255s] wrote defects_model_year.csv 53109 rows 4202808 bytes
-[    282s] vehicles tested in 2023 : 31330298 pairs in kept models: 27616142 same make/model share: 0.9998197167305255
-[    284s] wrote mileage_pairs.csv 6735 rows 400372 bytes
-[    297s] wrote advisory_followup_category.csv 4202 rows 218539 bytes
-[    312s] wrote advisory_followup_component.csv 8506 rows 415162 bytes
-[    318s] wrote not_seen_again.csv 6566 rows 289220 bytes
-[    325s] wrote benchmark_pairs.csv 64 rows 2803 bytes
-[    325s] done
+[     70s] 2024 result files: 12 item files: 12
+[    127s] 2024 class 4 result rows: 63127836 unique tests: 40181109
+[    153s] 2024 distinct defect rows so far: 137652628
+[    153s] defect codes: (4432, 28)
+[    153s] categories: ['Suspension', 'Brakes', 'Steering', 'Lamps, reflectors and electrical equipment', 'Lamps, Reflectors and Electrical Equipment', 'Body, chassis, structure', 'Motor tricycles and quadricycles', 'Noise, emissions and leaks', 'Body, Structure and General Items', 'Seat Belts and Supplementary Restraint Systems', 'Exhaust, Fuel and Emissions', 'Tyres', 'Visibility', 'Road Wheels', 'Towbars', 'Registration Plates and VIN', "Driver's View of the Road", 'Buses and coaches supplementary tests', 'Seat belts and supplementary restraint systems', 'Seat belt installation check', 'Non-component advisories', 'Driving Controls and Speed Limiters', 'Speedometer and speed limiter', 'Identification of the vehicle', 'Items Not Tested']
+[    154s] defect codes used but missing from lookup: 28
+[    154s] defect type codes: [('A', 86365386), ('F', 34757351), ('M', 11550429), ('P', 4979462)]
+[    183s] models kept: (844, 31229181) of 33086697 normal tests in 2024
+[    196s] wrote model_year.csv 14387 rows 1069274 bytes
+[    206s] wrote model_fuel.csv 2645 rows 205625 bytes
+[    214s] wrote benchmark_age.csv 129 rows 8694 bytes
+[    237s] wrote fail_category.csv 66276 rows 2928294 bytes
+[    240s] wrote benchmark_category.csv 902 rows 28173 bytes
+[    254s] wrote defects_model.csv 60067 rows 6696178 bytes
+[    257s] wrote defects_model_year.csv 53109 rows 4203654 bytes
+[    285s] vehicles tested in 2023 : 31330298 pairs in kept models: 27616142 same make/model share: 0.9998197167305255
+[    288s] wrote mileage_pairs.csv 6735 rows 400374 bytes
+[    302s] wrote advisory_followup_category.csv 4202 rows 218537 bytes
+[    316s] wrote advisory_followup_component.csv 8506 rows 415165 bytes
+[    322s] wrote not_seen_again.csv 6566 rows 289221 bytes
+[    330s] wrote benchmark_pairs.csv 64 rows 2803 bytes
+[    330s] done
 build exit=0
-/dev/root       145G   82G   63G  57% /
-finished: Thu Dec 17 12:29:06 UTC 2026
+/dev/root       145G   83G   62G  58% /
+finished: Thu Dec 17 15:30:26 UTC 2026
 exit=0

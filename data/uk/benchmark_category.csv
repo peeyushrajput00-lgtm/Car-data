@@ -1,10 +1,10 @@
 reg_year,category,n_tests
 1960,"Lamps, reflectors and electrical equipment",43
 1960,Brakes,38
-1960,Visibility,24
 1960,Suspension,24
-1960,"Body, chassis, structure",10
+1960,Visibility,24
 1960,Steering,10
+1960,"Body, chassis, structure",10
 1960,Tyres,4
 1960,Seat belts and supplementary restraint systems,2
 1960,Road Wheels,1
@@ -17,8 +17,8 @@ reg_year,category,n_tests
 1961,Tyres,4
 1961,Road Wheels,3
 1961,Seat belts and supplementary restraint systems,2
-1961,"Noise, emissions and leaks",1
 1961,Carrier,1
+1961,"Noise, emissions and leaks",1
 1962,Brakes,38
 1962,"Lamps, reflectors and electrical equipment",37
 1962,Suspension,22
@@ -37,8 +37,8 @@ reg_year,category,n_tests
 1963,Road Wheels,3
 1963,"Noise, emissions and leaks",3
 1963,Tyres,2
-1963,Seat belts and supplementary restraint systems,1
 1963,Identification of the vehicle,1
+1963,Seat belts and supplementary restraint systems,1
 1964,"Lamps, reflectors and electrical equipment",73
 1964,Brakes,71
 1964,Suspension,41
@@ -46,8 +46,8 @@ reg_year,category,n_tests
 1964,Steering,25
 1964,"Body, chassis, structure",16
 1964,"Noise, emissions and leaks",8
-1964,Tyres,6
 1964,Seat belts and supplementary restraint systems,6
+1964,Tyres,6
 1965,"Lamps, reflectors and electrical equipment",85
 1965,Brakes,64
 1965,Visibility,58
@@ -66,10 +66,10 @@ reg_year,category,n_tests
 1966,Steering,36
 1966,"Body, chassis, structure",33
 1966,"Noise, emissions and leaks",9
-1966,Seat belts and supplementary restraint systems,7
 1966,Tyres,7
-1966,Identification of the vehicle,2
+1966,Seat belts and supplementary restraint systems,7
 1966,Road Wheels,2
+1966,Identification of the vehicle,2
 1967,Brakes,124
 1967,"Lamps, reflectors and electrical equipment",121
 1967,Visibility,73
@@ -92,8 +92,8 @@ reg_year,category,n_tests
 1968,Seat belts and supplementary restraint systems,10
 1968,"Noise, emissions and leaks",6
 1968,Road Wheels,5
-1968,Identification of the vehicle,1
 1968,Seat belt installation check,1
+1968,Identification of the vehicle,1
 1969,"Lamps, reflectors and electrical equipment",155
 1969,Brakes,118
 1969,Visibility,75
@@ -174,8 +174,8 @@ reg_year,category,n_tests
 1975,Steering,34
 1975,Tyres,13
 1975,Seat belts and supplementary restraint systems,11
-1975,Identification of the vehicle,3
 1975,Road Wheels,3
+1975,Identification of the vehicle,3
 1976,"Lamps, reflectors and electrical equipment",157
 1976,Brakes,85
 1976,"Noise, emissions and leaks",78
@@ -257,8 +257,8 @@ reg_year,category,n_tests
 1982,Identification of the vehicle,9
 1982,Road Wheels,3
 1982,Speedometer and speed limiter,2
-1982,Carrier,1
 1982,Seat belt installation check,1
+1982,Carrier,1
 1983,"Lamps, reflectors and electrical equipment",400
 1983,Brakes,282
 1983,Suspension,199
@@ -309,8 +309,8 @@ reg_year,category,n_tests
 1986,Identification of the vehicle,71
 1986,Road Wheels,20
 1986,Speedometer and speed limiter,18
-1986,Buses and coaches supplementary tests,2
 1986,Seat belt installation check,2
+1986,Buses and coaches supplementary tests,2
 1986,Spare wheel condition,1
 1987,"Lamps, reflectors and electrical equipment",1885
 1987,Brakes,1091
@@ -324,9 +324,9 @@ reg_year,category,n_tests
 1987,Identification of the vehicle,77
 1987,Road Wheels,18
 1987,Speedometer and speed limiter,11
-1987,Carrier,1
 1987,Buses and coaches supplementary tests,1
 1987,Seat belt installation check,1
+1987,Carrier,1
 1988,"Lamps, reflectors and electrical equipment",2290
 1988,Brakes,1391
 1988,Suspension,1130
@@ -370,8 +370,8 @@ reg_year,category,n_tests
 1990,Speedometer and speed limiter,19
 1990,Seat belt installation check,1
 1990,Buses and coaches supplementary tests,1
-1990,Carrier,1
 1990,Spare wheel condition,1
+1990,Carrier,1
 1991,"Lamps, reflectors and electrical equipment",3055
 1991,Brakes,2127
 1991,Suspension,1750
@@ -876,8 +876,8 @@ reg_year,category,n_tests
 2022,Identification of the vehicle,125
 2022,Road Wheels,125
 2022,Steering,67
-2022,Carrier,2
 2022,Spare wheel condition,2
+2022,Carrier,2
 2023,Tyres,711
 2023,"Lamps, reflectors and electrical equipment",510
 2023,Visibility,210
